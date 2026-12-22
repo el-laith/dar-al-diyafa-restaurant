@@ -2458,7 +2458,8 @@ button {
   border-radius: 999px;
   padding: 0.35rem 0.8rem;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
-  pointer-events: none;
+  pointer-events: auto;
+  cursor: pointer;
 }
 
 @media (max-width: 480px) {
