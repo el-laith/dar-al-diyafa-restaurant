@@ -565,6 +565,55 @@
       const refNum = 'DD-' + Math.floor(1000 + Math.random() * 9000);
       const formattedDate = formatArabicDate(fields.date.value);
 
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn ? submitBtn.textContent : '';
+      let statusEl = document.getElementById('booking-submit-status');
+      if (!statusEl) {
+        statusEl = document.createElement('p');
+        statusEl.id = 'booking-submit-status';
+        statusEl.className = 'field-error';
+        statusEl.setAttribute('role', 'alert');
+        if (submitBtn && submitBtn.parentNode) {
+          submitBtn.parentNode.insertBefore(statusEl, submitBtn.nextSibling);
+        }
+      }
+      statusEl.textContent = '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'جاري إرسال طلب الحجز...';
+      }
+
+      const payload = {
+        name: fields.name.value.trim(),
+        phone: toWesternDigits(fields.phone.value).trim(),
+        email: fields.email ? toWesternDigits(fields.email.value).trim() : '',
+        date: formattedDate,
+        time: fields.time.value,
+        guests: fields.count.value,
+        area: fields.area ? fields.area.value : '',
+        notes: fields.notes ? fields.notes.value.trim() : '',
+        ref: refNum
+      };
+
+      fetch('https://m7laith.app.n8n.cloud/webhook/dar-al-diyafa-form', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function (res) {
+        if (!res.ok) throw new Error('submit failed');
+        return res.json().catch(function () { return {}; });
+      }).then(function () {
+        showSuccess();
+      }).catch(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+        statusEl.textContent = 'حصلت مشكلة في إرسال طلب الحجز، جرّب تاني أو كلّمنا واتساب على 01111111111.';
+      });
+
+      function showSuccess() {
+
       document.getElementById('confirm-name').textContent = fields.name.value.trim();
       document.getElementById('confirm-ref').textContent = refNum;
       document.getElementById('confirm-datetime').textContent = formattedDate + ' • ' + fields.time.value;
@@ -585,6 +634,7 @@
       form.hidden = true;
       successPanel.hidden = false;
       successPanel.focus({ preventScroll: true });
+      }
     });
 
     if (newBookingBtn) {
