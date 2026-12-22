@@ -22,7 +22,6 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="alternate icon" href="favicon.ico">
 
   <!-- Google Fonts: Amiri (Luxury Classical Display) & Tajawal (Clean Modern Arabic UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,7 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 
   <!-- @n8n/chat Base Stylesheet (loaded before custom theme overrides) -->
-  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat@2.6.4/dist/style.css" rel="stylesheet">
 
   <!-- Early Image Fallback Handler -->
   <script>
@@ -70,7 +69,7 @@
     };
   </script>
 
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261222b">
 
   <!-- Structured Data (JSON-LD) for Egyptian Fine Dining Restaurant SEO -->
   <script type="application/ld+json">
@@ -2024,13 +2023,11 @@
     </div>
   </div>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=20261222b" defer></script>
 
   <!-- ==================== @n8n/chat PRODUCTION WIDGET ==================== -->
   <script type="module">
-    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
-
-    createChat({
+    const chatConfig = {
       webhookUrl: 'https://m7laith.app.n8n.cloud/webhook/9b4c09ca-7050-4f7b-a42d-bed0f086054c/chat',
       mode: 'window',
       showWelcomeScreen: false,
@@ -2057,7 +2054,27 @@
           closeButtonTooltip: 'إغلاق'
         }
       }
-    });
+    };
+
+    // Load the widget from jsDelivr, falling back to unpkg if the CDN hiccups,
+    // so the chat button always appears (pinned version for stability).
+    async function loadDarChat() {
+      const sources = [
+        'https://cdn.jsdelivr.net/npm/@n8n/chat@2.6.4/dist/chat.bundle.es.js',
+        'https://unpkg.com/@n8n/chat@2.6.4/dist/chat.bundle.es.js'
+      ];
+      for (const src of sources) {
+        try {
+          const mod = await import(src);
+          mod.createChat(chatConfig);
+          return;
+        } catch (err) {
+          console.warn('Dar Al-Diyafa chat CDN failed, trying fallback:', src);
+        }
+      }
+      console.error('Dar Al-Diyafa chat could not load from any CDN.');
+    }
+    loadDarChat();
   </script>
 </body>
 </html>
