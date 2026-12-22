@@ -453,7 +453,7 @@
       }
       const cleaned = raw.replace(/[\s\-().]/g, '');
       if (!/^\+?\d{8,15}$/.test(cleaned)) {
-        setFieldError(fields.phone, 'err-guest-phone', 'يرجى إدخال رقم موبايل صحيح (مثال: 01559629556).');
+        setFieldError(fields.phone, 'err-guest-phone', 'يرجى إدخال رقم موبايل صحيح (مثال: 01111111111).');
         return false;
       }
       setFieldError(fields.phone, 'err-guest-phone', '');
