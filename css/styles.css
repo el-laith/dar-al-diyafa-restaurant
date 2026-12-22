@@ -1,15 +1,16 @@
 /* ==========================================================================
-   دار الضيافة (Dar Al-Diyafa) — Luxury Arabic Fine Dining Stylesheet
-   Pure CSS3 • RTL Native • Fully Responsive (375px / 768px / 1024px / 1440px+)
+   دار الضيافة (Dar Al-Diyafa) — Luxury Egyptian Fine Dining Stylesheet
+   Pure CSS3 • RTL Native • Egyptian Gold, Deep Emerald & Terracotta Identity
+   Fully Responsive (375px / 768px / 1024px / 1440px+) + @n8n/chat RTL Theme
    ========================================================================== */
 
 :root {
-  /* Dark Arabian Night Palette */
+  /* Dark Cairene Night & Espresso Palette */
   --bg-obsidian: #120D09;
-  --bg-espresso: #1A130D;
-  --bg-surface-dark: #231911;
+  --bg-espresso: #1A130E;
+  --bg-surface-dark: #231912;
   --bg-surface-elevated: #2D2016;
-  --border-dark-gold: rgba(200, 155, 83, 0.24);
+  --border-dark-gold: rgba(200, 155, 83, 0.26);
   --border-dark-subtle: rgba(250, 244, 234, 0.1);
 
   /* Warm Alabaster & Parchment Palette */
@@ -19,14 +20,16 @@
   --border-light-gold: rgba(158, 115, 48, 0.24);
   --border-light-subtle: rgba(31, 22, 16, 0.09);
 
-  /* Burnished Gold & Saffron Accents */
+  /* Burnished Gold, Royal Egyptian Emerald & Nile Terracotta Accents */
   --gold-light: #E8C882;
   --gold-primary: #C89B53;
   --gold-hover: #D7AD67;
   --gold-deep: #9A6F2B;
-  --gold-on-cream: #8A5F1D; /* High-contrast AA accessible gold on light bg */
+  --gold-on-cream: #8A5F1D;
+  --egypt-emerald: #1B4D3E;
+  --egypt-emerald-hover: #246350;
+  --egypt-emerald-soft: rgba(27, 77, 62, 0.24);
   --terracotta: #B85735;
-  --emerald-accent: #2E7D5B;
   --error-red: #E05A4F;
   --error-bg: rgba(224, 90, 79, 0.12);
 
@@ -51,6 +54,63 @@
   --shadow-light: 0 16px 38px rgba(38, 25, 14, 0.08);
   --shadow-gold: 0 10px 28px rgba(200, 155, 83, 0.25);
   --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* @n8n/chat Custom Theme Variables (Covers both v1 single-dash & v2.6 double-dash tokens) */
+  --chat--color-primary: #C89B53;
+  --chat--color--primary: #C89B53;
+  --chat--color-primary-shade-50: #B4863E;
+  --chat--color--primary-shade-50: #B4863E;
+  --chat--color-primary-shade-100: #9A6F2B;
+  --chat--color--primary--shade-100: #9A6F2B;
+  --chat--color-secondary: #1B4D3E;
+  --chat--color--secondary: #1B4D3E;
+  --chat--color-secondary-shade-50: #153D31;
+  --chat--color-white: #FAF5EC;
+  --chat--color-light: #F3EAD9;
+  --chat--color-light-shade-50: #E4D6BF;
+  --chat--color-light-shade-100: #CBB89A;
+  --chat--color-medium: #B9A68E;
+  --chat--color-dark: #16100B;
+  --chat--color-typing: #463528;
+  --chat--spacing: 1rem;
+  --chat--border-radius: 14px;
+  --chat--font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+  --chat--window--width: min(385px, calc(100vw - 24px));
+  --chat--window--height: min(550px, calc(100svh - 108px));
+  --chat--window--bottom: 16px;
+  --chat--window--right: 16px;
+  --chat--window--z-index: 970;
+  --chat--window--border: 1px solid rgba(200, 155, 83, 0.45);
+  --chat--window--border-radius: 18px;
+  --chat--header--background: linear-gradient(135deg, #16100B 0%, #1B4D3E 100%);
+  --chat--header--color: #FAF4EA;
+  --chat--header--padding: 1rem 1.15rem;
+  --chat--heading--font-size: 1.25rem;
+  --chat--subtitle--font-size: 0.84rem;
+  --chat--subtitle--line-height: 1.5;
+  --chat--body--background: #F6EFE2;
+  --chat--message--font-size: 0.95rem;
+  --chat--message--padding: 0.78rem 0.95rem;
+  --chat--message--border-radius: 14px;
+  --chat--message--bot--background: #FFFFFF;
+  --chat--message--bot--color: #1E150F;
+  --chat--message--bot--border: 1px solid rgba(158, 115, 48, 0.2);
+  --chat--message--user--background: #1B4D3E;
+  --chat--message--user--color: #FAF4EA;
+  --chat--toggle--size: 54px;
+  --chat--toggle--background: linear-gradient(135deg, #E8C882 0%, #C89B53 58%, #9A6F2B 100%);
+  --chat--toggle--hover--background: #D7AD67;
+  --chat--toggle--active--background: #9A6F2B;
+  --chat--toggle--color: #16100A;
+  --chat--input--background: #FFFFFF;
+  --chat--input--text-color: #1E150F;
+  --chat--input--container--background: #FFFFFF;
+  --chat--input--send--button--background: #FFFFFF;
+  --chat--input--send--button--color: #1B4D3E;
+  --chat--input--send--button--background-hover: #F3EAD9;
+  --chat--input--send--button--color-hover: #9A6F2B;
+  --chat--footer--background: #EFE4D1;
+  --chat--footer--color: #463528;
 }
 
 /* ==================== RESET & BASE GUARDRAILS ==================== */
@@ -133,7 +193,6 @@ button {
   display: none !important;
 }
 
-/* Bidirectional Utility for Phone Numbers, Emails, Reference Codes */
 .ltr-text {
   direction: ltr;
   unicode-bidi: isolate;
@@ -145,7 +204,6 @@ button {
   text-align: left;
 }
 
-/* Screen Reader Only */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -158,7 +216,6 @@ button {
   border: 0;
 }
 
-/* Accessible Focus Ring */
 :focus-visible {
   outline: 2px solid var(--gold-light);
   outline-offset: 3px;
@@ -169,7 +226,6 @@ button {
   outline-offset: 3px;
 }
 
-/* Skip Link */
 .skip-link {
   position: fixed;
   top: -100px;
@@ -201,13 +257,15 @@ button {
 }
 
 .section-dark {
-  background: radial-gradient(circle at 80% 10%, rgba(200, 155, 83, 0.07), transparent 52%),
+  background: radial-gradient(circle at 82% 12%, rgba(27, 77, 62, 0.16), transparent 48%),
+              radial-gradient(circle at 18% 85%, rgba(200, 155, 83, 0.08), transparent 50%),
               linear-gradient(180deg, var(--bg-obsidian) 0%, var(--bg-espresso) 100%);
   color: var(--text-ivory);
 }
 
 .section-cream {
-  background: radial-gradient(circle at 15% 15%, rgba(200, 155, 83, 0.1), transparent 45%),
+  background: radial-gradient(circle at 15% 15%, rgba(27, 77, 62, 0.06), transparent 45%),
+              radial-gradient(circle at 85% 20%, rgba(200, 155, 83, 0.1), transparent 45%),
               linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-parchment) 100%);
   color: var(--text-ink);
 }
@@ -301,8 +359,8 @@ button {
 }
 
 .btn-sm {
-  padding: 0.55rem 1.15rem;
-  font-size: 0.88rem;
+  padding: 0.52rem 1.1rem;
+  font-size: 0.86rem;
 }
 
 .btn-block {
@@ -319,6 +377,18 @@ button {
   transform: translateY(-2px);
   box-shadow: 0 14px 32px rgba(200, 155, 83, 0.38);
   filter: brightness(1.05);
+}
+
+.btn-emerald {
+  background: var(--egypt-emerald);
+  color: var(--text-ivory);
+  border-color: rgba(232, 200, 130, 0.42);
+}
+
+.btn-emerald:hover {
+  background: var(--egypt-emerald-hover);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
 }
 
 .btn-outline-gold {
@@ -340,8 +410,8 @@ button {
 }
 
 .btn-dark-gold:hover {
-  background: var(--gold-on-cream);
-  border-color: var(--gold-on-cream);
+  background: var(--egypt-emerald);
+  border-color: var(--egypt-emerald);
   color: #FFFFFF;
   transform: translateY(-2px);
 }
@@ -355,17 +425,17 @@ button {
   height: var(--header-height);
   display: flex;
   align-items: center;
-  background: rgba(18, 13, 9, 0.78);
+  background: rgba(18, 13, 9, 0.8);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(200, 155, 83, 0.16);
+  border-bottom: 1px solid rgba(200, 155, 83, 0.18);
   transition: background-color 0.3s ease, box-shadow 0.3s ease, height 0.3s ease;
 }
 
 .site-header.is-scrolled {
   background: rgba(16, 11, 8, 0.96);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-  border-bottom-color: rgba(200, 155, 83, 0.3);
+  border-bottom-color: rgba(200, 155, 83, 0.32);
 }
 
 .header-inner {
@@ -408,7 +478,7 @@ button {
 .brand-tagline {
   font-size: 0.73rem;
   color: var(--gold-light);
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .primary-nav {
@@ -534,7 +604,7 @@ button {
   bottom: 0;
   z-index: 1100;
   width: min(86vw, 360px);
-  background: linear-gradient(180deg, #1B130D 0%, #120D09 100%);
+  background: linear-gradient(180deg, #1B130D 0%, #13221C 65%, #120D09 100%);
   border-left: 1px solid var(--border-dark-gold);
   box-shadow: -16px 0 40px rgba(0, 0, 0, 0.6);
   display: flex;
@@ -571,23 +641,23 @@ button {
 }
 
 .drawer-nav {
-  padding-block: 1.25rem;
+  padding-block: 1.15rem;
   flex: 1;
 }
 
 .drawer-list {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.3rem;
 }
 
 .drawer-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.82rem 1rem;
+  padding: 0.78rem 1rem;
   border-radius: var(--radius-sm);
-  font-size: 1.05rem;
+  font-size: 1.04rem;
   font-weight: 600;
   color: var(--text-ivory);
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -600,11 +670,11 @@ button {
 }
 
 .drawer-footer {
-  padding-top: 1.15rem;
+  padding-top: 1.1rem;
   border-top: 1px solid var(--border-dark-subtle);
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 0.65rem;
 }
 
 .drawer-contact-quick {
@@ -613,6 +683,7 @@ button {
   justify-content: space-between;
   font-size: 0.9rem;
   color: var(--text-muted-on-dark);
+  padding-top: 0.2rem;
 }
 
 .drawer-contact-quick a {
@@ -642,22 +713,26 @@ button {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  filter: saturate(0.95) brightness(0.45);
+  filter: saturate(0.95) brightness(0.42);
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 75% 35%, rgba(18, 13, 9, 0.48) 0%, rgba(18, 13, 9, 0.88) 70%),
-              linear-gradient(180deg, rgba(18, 13, 9, 0.65) 0%, rgba(18, 13, 9, 0.4) 50%, var(--bg-obsidian) 100%);
+  background: radial-gradient(circle at 75% 35%, rgba(27, 77, 62, 0.34) 0%, rgba(18, 13, 9, 0.88) 70%),
+              linear-gradient(180deg, rgba(18, 13, 9, 0.65) 0%, rgba(18, 13, 9, 0.42) 50%, var(--bg-obsidian) 100%);
 }
 
+/* Subtle Islamic / Cairene Geometric Mashrabiya Lattice Accent */
 .hero-pattern {
   position: absolute;
   inset: 0;
-  opacity: 0.06;
-  background-image: radial-gradient(var(--gold-light) 1px, transparent 1px);
-  background-size: 28px 28px;
+  opacity: 0.065;
+  background-image:
+    radial-gradient(var(--gold-light) 1px, transparent 1px),
+    radial-gradient(var(--gold-primary) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
 }
 
 .hero-grid {
@@ -675,8 +750,8 @@ button {
   gap: 0.55rem;
   padding: 0.42rem 1rem;
   border-radius: 999px;
-  background: rgba(200, 155, 83, 0.14);
-  border: 1px solid rgba(232, 200, 130, 0.35);
+  background: rgba(27, 77, 62, 0.45);
+  border: 1px solid rgba(232, 200, 130, 0.4);
   color: var(--gold-light);
   font-size: 0.88rem;
   font-weight: 700;
@@ -690,18 +765,18 @@ button {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.1rem, 4vw, 3.75rem);
-  line-height: 1.34;
+  font-size: clamp(2.05rem, 3.9vw, 3.65rem);
+  line-height: 1.35;
   font-weight: 700;
   color: var(--text-ivory);
   margin-bottom: 1.2rem;
 }
 
 .hero-lead {
-  font-size: clamp(1.02rem, 1.35vw, 1.18rem);
+  font-size: clamp(1.01rem, 1.32vw, 1.15rem);
   color: var(--text-sand);
   line-height: 1.85;
-  max-width: 600px;
+  max-width: 615px;
   margin-bottom: 2rem;
 }
 
@@ -728,19 +803,19 @@ button {
 
 .stat-value {
   font-family: var(--font-display);
-  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  font-size: clamp(1.45rem, 2.2vw, 1.95rem);
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.15;
   color: var(--gold-light);
 }
 
 .star-mini {
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   color: var(--gold-primary);
 }
 
 .stat-label {
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   color: var(--text-muted-on-dark);
 }
 
@@ -750,7 +825,6 @@ button {
   background: rgba(200, 155, 83, 0.25);
 }
 
-/* Hero Arched Showcase */
 .hero-visual {
   display: flex;
   justify-content: center;
@@ -759,7 +833,7 @@ button {
 .arch-showcase {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 450px;
   padding-inline: 0.75rem;
 }
 
@@ -767,8 +841,8 @@ button {
   position: relative;
   border-radius: 220px 220px 24px 24px;
   overflow: hidden;
-  aspect-ratio: 4 / 4.8;
-  border: 2px solid rgba(232, 200, 130, 0.45);
+  aspect-ratio: 4 / 4.6;
+  border: 2px solid rgba(232, 200, 130, 0.48);
   box-shadow: var(--shadow-dark);
   background: var(--bg-surface-dark);
 }
@@ -801,9 +875,9 @@ button {
   gap: 0.7rem;
   padding: 0.7rem 1rem;
   border-radius: var(--radius-md);
-  background: rgba(22, 16, 11, 0.92);
+  background: rgba(20, 15, 11, 0.93);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(232, 200, 130, 0.35);
+  border: 1px solid rgba(232, 200, 130, 0.38);
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
   max-width: calc(100% - 1.5rem);
 }
@@ -825,7 +899,8 @@ button {
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: rgba(200, 155, 83, 0.16);
+  background: var(--egypt-emerald-soft);
+  border: 1px solid rgba(232, 200, 130, 0.28);
   color: var(--gold-light);
   display: inline-flex;
   align-items: center;
@@ -919,7 +994,7 @@ button {
   position: absolute;
   top: 1.25rem;
   left: 0;
-  background: var(--bg-espresso);
+  background: linear-gradient(135deg, #1A130E 0%, #1B4D3E 100%);
   color: var(--text-ivory);
   padding: 0.85rem 1.15rem;
   border-radius: var(--radius-md);
@@ -931,14 +1006,14 @@ button {
 .crest-num {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: 1.45rem;
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.15;
   color: var(--gold-light);
 }
 
 .crest-label {
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   color: var(--text-sand);
 }
 
@@ -962,7 +1037,7 @@ button {
   gap: 0.95rem;
   padding: 1rem 1.15rem;
   border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.75);
   border: 1px solid var(--border-light-subtle);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
@@ -976,8 +1051,8 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: rgba(138, 95, 29, 0.11);
-  color: var(--gold-on-cream);
+  background: rgba(27, 77, 62, 0.1);
+  color: var(--egypt-emerald);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -999,8 +1074,8 @@ button {
 
 .chef-quote {
   padding: 1.15rem 1.35rem;
-  border-right: 3px solid var(--gold-on-cream);
-  background: rgba(138, 95, 29, 0.07);
+  border-right: 3px solid var(--egypt-emerald);
+  background: rgba(27, 77, 62, 0.06);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   font-family: var(--font-display);
   font-size: 1.14rem;
@@ -1093,6 +1168,60 @@ button {
   box-shadow: var(--shadow-dark);
 }
 
+@media (min-width: 720px) {
+  .menu-card-royal {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(260px, 38%) minmax(0, 1fr);
+    border-color: rgba(232, 200, 130, 0.36);
+    background: linear-gradient(135deg, #241A12 0%, #172A22 100%);
+  }
+
+  .menu-card-royal .menu-card-img {
+    aspect-ratio: auto;
+    min-height: 220px;
+  }
+
+  .menu-card-royal .menu-card-body {
+    justify-content: center;
+    padding: 1.6rem 1.85rem;
+  }
+
+  .menu-card-royal .dish-name {
+    font-size: 1.42rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .menu-card-span-2 {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: minmax(250px, 44%) minmax(0, 1fr);
+  }
+
+  .menu-card-span-2 .menu-card-img {
+    aspect-ratio: auto;
+    min-height: 215px;
+  }
+
+  .menu-card-span-2 .menu-card-body {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 720px) and (max-width: 991.98px) {
+  .menu-card-span-2 {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+  }
+
+  .menu-card-span-2 .menu-card-img {
+    aspect-ratio: auto;
+    min-height: 210px;
+  }
+}
+
 .menu-card-img {
   position: relative;
   aspect-ratio: 16 / 11;
@@ -1125,8 +1254,15 @@ button {
 }
 
 .dish-tag.tag-veg {
-  border-color: rgba(100, 205, 154, 0.45);
-  color: #8CE2B8;
+  background: rgba(21, 61, 49, 0.92);
+  border-color: rgba(132, 225, 184, 0.45);
+  color: #9BF0C7;
+}
+
+.dish-tag.tag-clay {
+  background: rgba(122, 48, 24, 0.92);
+  border-color: rgba(240, 174, 138, 0.48);
+  color: #FFD7C2;
 }
 
 .menu-card-body {
@@ -1148,14 +1284,14 @@ button {
 
 .dish-name {
   font-family: var(--font-display);
-  font-size: 1.22rem;
-  line-height: 1.35;
+  font-size: 1.2rem;
+  line-height: 1.38;
   color: var(--text-ivory);
   min-width: 0;
 }
 
 .dish-price {
-  font-size: 1.12rem;
+  font-size: 1.14rem;
   font-weight: 800;
   color: var(--gold-light);
   white-space: nowrap;
@@ -1164,7 +1300,7 @@ button {
 
 .dish-price small {
   font-size: 0.78rem;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--text-muted-on-dark);
 }
 
@@ -1241,13 +1377,13 @@ button {
   gap: 0.45rem;
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--gold-on-cream);
+  color: var(--egypt-emerald);
   margin-bottom: 0.5rem;
 }
 
 .featured-name {
   font-family: var(--font-display);
-  font-size: 1.42rem;
+  font-size: 1.4rem;
   line-height: 1.35;
   color: var(--text-ink);
   margin-bottom: 0.65rem;
@@ -1494,8 +1630,8 @@ button {
 .occasion-pill {
   padding: 0.22rem 0.75rem;
   border-radius: 999px;
-  background: rgba(138, 95, 29, 0.1);
-  color: var(--gold-on-cream);
+  background: rgba(27, 77, 62, 0.1);
+  color: var(--egypt-emerald);
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -1520,7 +1656,7 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--bg-espresso);
+  background: linear-gradient(135deg, #1A130E, #1B4D3E);
   color: var(--gold-light);
   font-family: var(--font-display);
   font-size: 1.2rem;
@@ -1574,7 +1710,7 @@ button {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: rgba(200, 155, 83, 0.15);
+  background: rgba(27, 77, 62, 0.35);
   border: 1px solid var(--border-dark-gold);
   color: var(--gold-light);
   display: inline-flex;
@@ -1600,11 +1736,11 @@ button {
 .direct-booking-card {
   padding: 1.35rem;
   border-radius: var(--radius-md);
-  background: rgba(200, 155, 83, 0.08);
+  background: rgba(27, 77, 62, 0.18);
   border: 1px solid var(--border-dark-gold);
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
+  gap: 0.5rem;
 }
 
 .direct-label {
@@ -1612,15 +1748,23 @@ button {
   color: var(--text-sand);
 }
 
+.direct-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
 .direct-phone {
-  font-size: 1.38rem;
+  font-size: 1.42rem;
   font-weight: 800;
   color: var(--gold-light);
-  width: fit-content;
+  letter-spacing: 0.03em;
 }
 
 .direct-note {
-  font-size: 0.82rem;
+  font-size: 0.83rem;
   color: var(--text-muted-on-dark);
 }
 
@@ -1757,7 +1901,7 @@ button {
   display: inline-block;
   padding: 0.28rem 0.9rem;
   border-radius: 999px;
-  background: rgba(46, 125, 91, 0.22);
+  background: rgba(27, 77, 62, 0.4);
   border: 1px solid rgba(116, 219, 173, 0.4);
   color: #95ECC4;
   font-size: 0.82rem;
@@ -1859,8 +2003,8 @@ button {
   gap: 0.45rem;
   padding: 0.26rem 0.75rem;
   border-radius: 999px;
-  background: rgba(46, 125, 91, 0.12);
-  color: #1E6446;
+  background: rgba(27, 77, 62, 0.13);
+  color: var(--egypt-emerald);
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -1893,7 +2037,7 @@ button {
   gap: 0.4rem 0.75rem;
   padding-bottom: 0.7rem;
   border-bottom: 1px dashed var(--border-light-subtle);
-  font-size: 0.94rem;
+  font-size: 0.93rem;
 }
 
 .day-name {
@@ -1909,11 +2053,11 @@ button {
   border-bottom: none !important;
   padding: 0.65rem 0.85rem !important;
   border-radius: var(--radius-sm);
-  background: rgba(138, 95, 29, 0.08);
+  background: rgba(27, 77, 62, 0.08);
 }
 
 .hours-highlight .day-hours {
-  color: var(--gold-on-cream);
+  color: var(--egypt-emerald);
   font-weight: 700;
 }
 
@@ -1940,8 +2084,8 @@ button {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(138, 95, 29, 0.11);
-  color: var(--gold-on-cream);
+  background: rgba(27, 77, 62, 0.1);
+  color: var(--egypt-emerald);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1965,6 +2109,10 @@ button {
 .contact-link {
   color: var(--gold-on-cream);
   font-weight: 700;
+}
+
+.contact-whatsapp-link {
+  color: var(--egypt-emerald);
 }
 
 .contact-link:hover {
@@ -2019,7 +2167,7 @@ button {
   color: var(--text-muted-on-cream);
 }
 
-/* ==================== 9. FOOTER & BACK TO TOP ==================== */
+/* ==================== 9. FOOTER & FLOATING CONTROLS ==================== */
 .site-footer {
   background: #0D0906;
   color: var(--text-sand);
@@ -2135,10 +2283,11 @@ button {
   color: #95ECC4;
 }
 
+/* Generous inline & bottom clearance so neither left floating dock nor right @n8n/chat button covers footer text */
 .footer-bottom {
   padding-top: 1.4rem;
-  padding-bottom: 1.8rem;
-  padding-left: 4.25rem;
+  padding-bottom: 2.4rem;
+  padding-inline: 4.85rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2160,32 +2309,129 @@ button {
   font-weight: 700;
 }
 
-.back-to-top {
+/* Left Floating Dock (WhatsApp + Back-to-Top) — opposite @n8n/chat on bottom-right */
+.floating-dock-left {
   position: fixed;
-  bottom: 1.4rem;
-  left: 1.4rem;
-  z-index: 950;
-  width: 46px;
-  height: 46px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 960;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.back-to-top {
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--gold-light), var(--gold-primary));
-  color: #16100A;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  background: rgba(26, 19, 14, 0.94);
+  border: 1.5px solid var(--gold-primary);
+  color: var(--gold-light);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
 }
 
 .back-to-top:hover {
+  background: var(--gold-primary);
+  color: #16100A;
+  transform: translateY(-2px);
+}
+
+.whatsapp-float {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #25855A 0%, #1B4D3E 100%);
+  border: 1.5px solid rgba(232, 200, 130, 0.65);
+  color: #FAF4EA;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.whatsapp-float:hover {
   transform: translateY(-3px);
+  filter: brightness(1.08);
+  box-shadow: 0 14px 30px rgba(27, 77, 62, 0.55);
+}
+
+/* ==================== @n8n/chat RTL & LUXURY OVERRIDES ==================== */
+.n8n-chat,
+.chat-window-wrapper {
+  font-family: var(--font-body) !important;
+  direction: rtl;
+}
+
+.chat-window-wrapper .chat-window {
+  direction: rtl;
+  text-align: right;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.55) !important;
+  border: 1px solid rgba(200, 155, 83, 0.48) !important;
+  overflow: hidden;
+}
+
+.chat-window-wrapper .chat-header {
+  direction: rtl;
+  text-align: right;
+  border-bottom: 1px solid rgba(232, 200, 130, 0.3) !important;
+}
+
+.chat-window-wrapper .chat-heading h1 {
+  font-family: var(--font-display) !important;
+  font-size: 1.32rem !important;
+  color: var(--gold-light) !important;
+  margin: 0 !important;
+}
+
+.chat-window-wrapper .chat-header p {
+  font-size: 0.84rem !important;
+  color: var(--text-sand) !important;
+}
+
+.chat-window-wrapper .chat-messages-list,
+.chat-window-wrapper .chat-message,
+.chat-window-wrapper .chat-message-markdown {
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-body) !important;
+}
+
+.chat-window-wrapper .chat-inputs {
+  direction: rtl;
+}
+
+.chat-window-wrapper .chat-inputs textarea {
+  direction: rtl !important;
+  text-align: right !important;
+  font-family: var(--font-body) !important;
+  font-size: 0.96rem !important;
+}
+
+.chat-window-wrapper .chat-window-toggle {
+  border: 1.5px solid rgba(250, 244, 234, 0.42) !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48), 0 0 0 3px rgba(200, 155, 83, 0.18) !important;
+}
+
+/* Hide floating buttons cleanly when full-screen drawer or gallery modal is open */
+body.drawer-open .chat-window-wrapper,
+body.modal-open .chat-window-wrapper,
+body.drawer-open .floating-dock-left,
+body.modal-open .floating-dock-left {
+  opacity: 0;
+  pointer-events: none;
 }
 
 /* ==================== SCROLL REVEAL ANIMATIONS ==================== */
 .js-enabled .reveal {
   opacity: 0;
   transform: translateY(22px);
-  transition: opacity 0.65s var(--ease-luxury), transform 0.65s var(--ease-luxury);
+  transition: opacity 0.6s var(--ease-luxury), transform 0.6s var(--ease-luxury);
 }
 
 .js-enabled .reveal.is-revealed {
@@ -2303,7 +2549,6 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  /* Balanced horizontal editorial cards on Tablet so 3 cards have zero orphan space */
   .featured-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -2346,12 +2591,22 @@ button {
   .footer-top {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .footer-bottom {
+    padding-inline: 4.5rem;
+    padding-bottom: 3rem;
+  }
 }
 
 /* Mobile & Small Tablet (<= 719.98px, includes 375px test target) */
 @media (max-width: 719.98px) {
   :root {
     --header-height: 68px;
+    --chat--toggle--size: 50px;
+    --chat--window--bottom: 12px;
+    --chat--window--right: 12px;
+    --chat--window--width: calc(100vw - 24px);
+    --chat--window--height: min(500px, calc(100svh - 96px));
   }
 
   .brand-name {
@@ -2368,8 +2623,8 @@ button {
   }
 
   .eyebrow-badge {
-    font-size: 0.78rem;
-    padding: 0.36rem 0.8rem;
+    font-size: 0.77rem;
+    padding: 0.36rem 0.78rem;
   }
 
   .hero-actions {
@@ -2399,8 +2654,12 @@ button {
     border: 1px solid rgba(200, 155, 83, 0.16);
   }
 
+  .stat-value {
+    font-size: 1.32rem;
+  }
+
   .stat-label {
-    font-size: 0.76rem;
+    font-size: 0.74rem;
   }
 
   .arch-showcase {
@@ -2430,7 +2689,6 @@ button {
     width: 56%;
   }
 
-  /* 2x2 Accessible Tabs Grid on Mobile — zero horizontal scroll, large touch targets */
   .menu-tabs-wrapper {
     width: 100%;
   }
@@ -2537,18 +2795,28 @@ button {
     width: 100%;
   }
 
-  .footer-bottom {
-    flex-direction: column;
-    text-align: center;
-    padding-left: 0;
-    padding-bottom: 4.75rem;
+  .floating-dock-left {
+    bottom: 12px;
+    left: 12px;
+    gap: 0.5rem;
+  }
+
+  .whatsapp-float {
+    width: 46px;
+    height: 46px;
   }
 
   .back-to-top {
-    width: 42px;
-    height: 42px;
-    bottom: 1rem;
-    left: 1rem;
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Ensures footer text stops completely above both left & right floating buttons at bottom of mobile scroll */
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    padding-inline: 0.5rem;
+    padding-bottom: 7.25rem;
   }
 
   .footer-badges {

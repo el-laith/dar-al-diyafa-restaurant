@@ -3,20 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دار الضيافة | مطعم عربي فاخر — أصالة الكرم وفنون الطهي العريق</title>
-  <meta name="description" content="مطعم دار الضيافة العربي الفاخر: تجربة طهي ملكية تجمع أعرق وصفات المطبخ العربي والمشويات على حطب السمر والمقبلات الأصيلة في أجواء معمارية دافئة وفاخرة. احجز طاولتك الآن.">
-  <meta name="keywords" content="دار الضيافة, مطعم عربي فاخر, مشويات عربية, مندي ملكي, مقبلات شرقية, حجز طاولة مطعم, ضيافة عربية">
+  <title>دار الضيافة | مطعم مصري فاخر — أصالة المائدة المصرية في مدينة نصر</title>
+  <meta name="description" content="دار الضيافة — مطعم مصري فاخر في شارع عباس العقاد، مدينة نصر، القاهرة. أكلات مصرية تقليدية بتقديم فاخر: حمام محشي بالفريك، ملوخية، محاشي، طواجن، مشويات على الفحم، فتة، وحلويات مصرية مع قاعات خاصة للعائلات والمناسبات.">
+  <meta name="keywords" content="دار الضيافة, مطعم مصري فاخر, مدينة نصر, عباس العقاد, القاهرة, حمام محشي, ملوخية, محاشي, طاجن عكاوي, فتة موزة, بط محمر, أم علي, كنافة بالمانجو">
   <meta name="author" content="دار الضيافة">
-  <meta name="theme-color" content="#140E0A">
+  <meta name="theme-color" content="#120D09">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://el-laith.github.io/dar-al-diyafa-restaurant/">
 
   <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="restaurant">
-  <meta property="og:locale" content="ar_AR">
+  <meta property="og:locale" content="ar_EG">
   <meta property="og:site_name" content="مطعم دار الضيافة">
-  <meta property="og:title" content="دار الضيافة | مطعم عربي فاخر">
-  <meta property="og:description" content="حيث تجتمع أصالة الكرم العربي بفنون الطهي الفاخر. استكشف قائمتنا الملكية واحجز طاولتك لأمسية لا تُنسى.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:title" content="دار الضيافة | مطعم مصري فاخر — مدينة نصر، القاهرة">
+  <meta property="og:description" content="أكلات مصرية تقليدية بتقديم فاخر في شارع عباس العقاد بمدينة نصر: حمام محشي، ملوخية، محاشي، طواجن فخار، مشويات على الفحم، وحلويات مصرية أصيلة. احجز طاولتك الآن.">
+  <meta property="og:url" content="https://el-laith.github.io/dar-al-diyafa-restaurant/">
+  <meta property="og:image" content="https://el-laith.github.io/dar-al-diyafa-restaurant/assets/dishes/royal-feast.svg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -27,7 +29,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 
-  <!-- Early Image Fallback Handler (catches errors even before deferred JS loads) -->
+  <!-- @n8n/chat Base Stylesheet (loaded before custom theme overrides) -->
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+
+  <!-- Early Image Fallback Handler -->
   <script>
     window.__darImgFallback = function (img) {
       if (!img || img.dataset.fallbackApplied === 'true') return;
@@ -42,7 +47,7 @@
       var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">' +
         '<defs>' +
         '<linearGradient id="gBg" x1="0%" y1="0%" x2="100%" y2="100%">' +
-        '<stop offset="0%" stop-color="#251A12"/><stop offset="100%" stop-color="#140E0A"/>' +
+        '<stop offset="0%" stop-color="#1E1610"/><stop offset="55%" stop-color="#152820"/><stop offset="100%" stop-color="#120D09"/>' +
         '</linearGradient>' +
         '<linearGradient id="gGold" x1="0%" y1="0%" x2="100%" y2="100%">' +
         '<stop offset="0%" stop-color="#E8CA82"/><stop offset="50%" stop-color="#C89B53"/><stop offset="100%" stop-color="#8F6526"/>' +
@@ -57,7 +62,7 @@
         '<path d="M -90 12 L -74 26 L 74 26 L 90 12"/>' +
         '</g>' +
         '<text x="400" y="352" text-anchor="middle" fill="#E8CA82" font-family="Amiri, serif" font-size="30" font-weight="700">' + safeTitle + '</text>' +
-        '<text x="400" y="396" text-anchor="middle" fill="#BFA98E" font-family="Tajawal, sans-serif" font-size="18">دار الضيافة • المطبخ العربي الفاخر</text>' +
+        '<text x="400" y="396" text-anchor="middle" fill="#BFA98E" font-family="Tajawal, sans-serif" font-size="18">دار الضيافة • مطعم مصري فاخر</text>' +
         '</svg>';
       img.removeAttribute('srcset');
       img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
@@ -67,41 +72,44 @@
 
   <link rel="stylesheet" href="css/styles.css">
 
-  <!-- Structured Data (JSON-LD) for Restaurant SEO -->
+  <!-- Structured Data (JSON-LD) for Egyptian Fine Dining Restaurant SEO -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "دار الضيافة",
-    "description": "مطعم عربي فاخر يقدم أعرق أطباق الضيافة العربية والمشويات على الفحم والمقبلات الأصيلة في أجواء ملكية دافئة.",
-    "servesCuisine": ["مطبخ عربي", "مطبخ شامي", "مطبخ خليجي", "مشويات فاخرة"],
-    "priceRange": "$$$",
-    "telephone": "+966-11-482-9900",
-    "email": "reservations@daraldiyafa.sa",
+    "description": "مطعم مصري فاخر يقدم أكلات مصرية تقليدية بتقديم فاخر: حمام محشي، ملوخية، محاشي، طواجن، مشويات على الفحم، فتة، وحلويات مصرية، مع قاعات خاصة للعائلات والمناسبات.",
+    "url": "https://el-laith.github.io/dar-al-diyafa-restaurant/",
+    "image": "https://el-laith.github.io/dar-al-diyafa-restaurant/assets/dishes/royal-feast.svg",
+    "servesCuisine": ["مطبخ مصري", "أكلات مصرية تقليدية", "مشويات على الفحم", "طواجن مصرية"],
+    "priceRange": "EGP",
+    "currenciesAccepted": "EGP",
+    "telephone": "+201559629556",
+    "email": "reservations@daraldiyafa-eg.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "بوليفارد الحي الدبلوماسي، شارع الكندي",
-      "addressLocality": "الرياض",
-      "addressCountry": "SA"
+      "streetAddress": "شارع عباس العقاد، مدينة نصر",
+      "addressLocality": "القاهرة",
+      "addressCountry": "EG"
     },
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday"],
-        "opens": "13:00",
+        "opens": "12:00",
         "closes": "00:00"
       },
       {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Thursday", "Friday"],
-        "opens": "13:00",
-        "closes": "01:30"
+        "opens": "12:00",
+        "closes": "01:00"
       }
     ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
-      "reviewCount": "1284"
+      "reviewCount": "1420"
     }
   }
   </script>
@@ -128,7 +136,7 @@
         </span>
         <span class="brand-text">
           <span class="brand-name">دار الضيافة</span>
-          <span class="brand-tagline">أصالة المذاق العربي الفاخر</span>
+          <span class="brand-tagline">مطعم مصري فاخر • القاهرة</span>
         </span>
       </a>
 
@@ -188,7 +196,7 @@
         </span>
         <span class="brand-text">
           <span class="brand-name">دار الضيافة</span>
-          <span class="brand-tagline">تجربة ملكية أصيلة</span>
+          <span class="brand-tagline">مطعم مصري فاخر • مدينة نصر</span>
         </span>
       </div>
       <button type="button" class="drawer-close" id="drawer-close" aria-label="إغلاق القائمة">
@@ -213,9 +221,10 @@
 
     <div class="drawer-footer">
       <a href="#reservation" class="btn btn-gold btn-block drawer-cta">احجز طاولتك الآن</a>
+      <a href="https://wa.me/201559629556" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-block">تواصل عبر واتساب</a>
       <div class="drawer-contact-quick">
-        <span>للحجز المباشر:</span>
-        <a href="tel:+966114829900" dir="ltr" class="ltr-text">+966 11 482 9900</a>
+        <span>للاتصال المباشر:</span>
+        <a href="tel:+201559629556" dir="ltr" class="ltr-text">01559629556</a>
       </div>
     </div>
   </aside>
@@ -232,7 +241,7 @@
           width="1600"
           height="1000"
           fetchpriority="high"
-          data-title="قاعة دار الضيافة الملكية"
+          data-title="قاعة دار الضيافة المصرية"
           onerror="window.__darImgFallback(this)"
           class="hero-bg-img"
         >
@@ -244,15 +253,15 @@
         <div class="hero-content reveal">
           <div class="eyebrow-badge">
             <span class="badge-star" aria-hidden="true">✦</span>
-            <span>إرث الضيافة العربية الفاخرة منذ ٢٠٠٨</span>
+            <span>مطعم مصري فاخر • شارع عباس العقاد، مدينة نصر</span>
           </div>
 
           <h1 id="hero-title" class="hero-title">
-            حيث تجتمع <span class="gold-accent">أصالة الكرم العربي</span> بفنون الطهي الملكي
+            حيث يلتقي <span class="gold-accent">كرم البيت المصري الأصيل</span> بفخامة التقديم الملكي
           </h1>
 
           <p class="hero-lead">
-            في «دار الضيافة»، نأخذكم في رحلة حسية عبر أعرق نكهات الشرق؛ من وهج المشويات المعتّقة على حطب السمر وعطر الزعفران والهيل، إلى دفء المجالس العربية المصممة لأمسيات لا تُنسى.
+            أهلًا بيكم في «دار الضيافة» بقلب القاهرة؛ بنحيي على سفرتكم أعرق أكلات المطبخ المصري بنفسها البلدي الأصيل: حمام محشي بالفريك، وبط محمر مع أرز معمر بالقشطة الفلاحي، وملوخية وطواجن فخار ومشويات على الفحم، في أجواء دافئة وقاعات خاصة تليق بجمعة العيلة وضيوفكم الكرام.
           </p>
 
           <div class="hero-actions">
@@ -264,25 +273,25 @@
               </svg>
             </a>
             <a href="#menu" class="btn btn-outline-gold btn-lg">
-              <span>استكشف قائمة الطعام</span>
+              <span>استكشف المنيو المصري</span>
             </a>
           </div>
 
           <!-- Hero Highlights / Stats -->
           <dl class="hero-stats" aria-label="أبرز أرقام دار الضيافة">
             <div class="stat-item">
-              <dt class="stat-label">عاماً من العراقة</dt>
-              <dd class="stat-value">+١٨</dd>
+              <dt class="stat-label">طبقًا مصريًا أصيلًا</dt>
+              <dd class="stat-value">24</dd>
             </div>
             <div class="stat-divider" aria-hidden="true"></div>
             <div class="stat-item">
-              <dt class="stat-label">طبقاً تراثياً فاخراً</dt>
-              <dd class="stat-value">+٤٥</dd>
+              <dt class="stat-label">تقييم ضيوف القاهرة</dt>
+              <dd class="stat-value">4.9 <span class="star-mini" aria-hidden="true">★</span></dd>
             </div>
             <div class="stat-divider" aria-hidden="true"></div>
             <div class="stat-item">
-              <dt class="stat-label">تقييم الضيوف</dt>
-              <dd class="stat-value">٤.٩ <span class="star-mini" aria-hidden="true">★</span></dd>
+              <dt class="stat-label">للعائلات والمناسبات</dt>
+              <dd class="stat-value">قاعات VIP</dd>
             </div>
           </dl>
         </div>
@@ -292,27 +301,27 @@
           <div class="arch-showcase">
             <div class="arch-frame">
               <img
-                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=82"
-                alt="وليمة مشويات دار الضيافة الملكية على الفحم مع المقبلات الشرقية"
-                width="900"
-                height="1100"
+                src="assets/dishes/royal-feast.svg"
+                alt="وليمة دار الضيافة المصرية الملكية تشمل البط المحمر والحمام المحشي والأرز المعمر والملوخية والمحاشي"
+                width="880"
+                height="660"
                 fetchpriority="high"
-                data-title="وليمة دار الضيافة الملكية"
+                data-title="وليمة دار الضيافة المصرية الملكية"
                 onerror="window.__darImgFallback(this)"
               >
             </div>
             <div class="floating-card floating-card-top">
               <span class="floating-icon" aria-hidden="true">🔥</span>
               <div>
-                <strong>شواء حي على حطب السمر</strong>
-                <span>لحوم بلدية طازجة يومياً</span>
+                <strong>طواجن فخار ومشويات فحم</strong>
+                <span>سمن بلدي ومكونات طازجة يوميًا</span>
               </div>
             </div>
             <div class="floating-card floating-card-bottom">
               <span class="floating-seal" aria-hidden="true">✦</span>
               <div>
-                <strong>مجالس خاصة VIP</strong>
-                <span>خصوصية وخدمة مضيف شخصي</span>
+                <strong>قاعات خاصة للعائلات</strong>
+                <span>خصوصية وراحة في قلب مدينة نصر</span>
               </div>
             </div>
           </div>
@@ -320,7 +329,7 @@
       </div>
 
       <a href="#about" class="scroll-cue" aria-label="انتقل إلى قسم من نحن">
-        <span class="scroll-cue-text">اكتشف الحكاية</span>
+        <span class="scroll-cue-text">اكتشف حكايتنا</span>
         <span class="scroll-cue-line" aria-hidden="true"></span>
       </a>
     </section>
@@ -333,28 +342,28 @@
           <div class="about-img-primary">
             <img
               src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=960&q=80"
-              alt="مجلس الطعام الداخلي الفاخر في مطعم دار الضيافة"
+              alt="قاعة الطعام العائلية الراقية في مطعم دار الضيافة بمدينة نصر"
               width="960"
               height="720"
               loading="lazy"
-              data-title="مجالس دار الضيافة الفاخرة"
+              data-title="قاعات دار الضيافة بالقاهرة"
               onerror="window.__darImgFallback(this)"
             >
           </div>
           <div class="about-img-secondary">
             <img
-              src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=640&q=80"
-              alt="تحضير المشويات العربية الطازجة على الجمر في مطبخ دار الضيافة"
-              width="640"
-              height="480"
+              src="assets/dishes/tagine-akkawi.svg"
+              alt="طاجن عكاوي مصري بالبصل المكرمل في الفخار البلدي"
+              width="880"
+              height="660"
               loading="lazy"
-              data-title="ركن الشواء على الجمر"
+              data-title="طاجن عكاوي بالبصل المكرمل"
               onerror="window.__darImgFallback(this)"
             >
           </div>
-          <div class="experience-crest" aria-label="أكثر من ثمانية عشر عاماً من الخبرة">
-            <span class="crest-num">٢٠٠٨</span>
-            <span class="crest-label">تأسست على إرث الكرم</span>
+          <div class="experience-crest" aria-label="دار الضيافة في مدينة نصر بالقاهرة">
+            <span class="crest-num">القاهرة</span>
+            <span class="crest-label">عباس العقاد • مدينة نصر</span>
           </div>
         </div>
 
@@ -365,13 +374,13 @@
             <span>من نحن • حكاية الدار</span>
           </div>
           <h2 id="about-title" class="section-title">
-            فلسفة <span class="gold-text-dark">إكرام الضيف</span> كما عرفتها البيوت العربية العريقة
+            نَفَس <span class="gold-text-dark">السفرة المصرية الأصيلة</span> بأرقى معايير الضيافة في القاهرة
           </h2>
           <p class="about-paragraph">
-            وُلدت «دار الضيافة» من شغف عميق بإحياء تقاليد المائدة العربية الأصيلة في أبهى صورها المعاصرة. نؤمن بأن الضيافة ليست مجرد طعام يُقدَّم، بل هي طقس متكامل يبدأ بعبق القهوة العربية المهيلة وبخور العود، ويكتمل بأطباق تُحضَّر بصبر وحرفية عالية.
+            في «دار الضيافة» بشارع عباس العقاد في مدينة نصر، جمعنا بين دفء البيوت المصرية العريقة وأناقة المطاعم الفاخرة. بنؤمن إن الأكل المصري الأصيل فن وتراث؛ يبدأ من صوت طشة الملوخية وريحة الفريك البلدي في الحمام المحشي، ويكتمل بطواجن الفخار المسبكة على هادي والأرز المعمر بوشه الذهبي.
           </p>
           <p class="about-paragraph">
-            ينتقي طهاتنا يومياً أجود اللحوم البلدية الطازجة، وزيت الزيتون المعصور على البارد، والزعفران النقي، والتوابل التي تُطحن في مطبخنا قبيل التحضير، لنقدم لكم توازناً فريداً بين أصالة الوصفات المتوارثة وأناقة التقديم الملكي.
+            بنختار مكوناتنا يوميًا بعناية فائقة من خير مزارع مصر: طيور ولحوم بلدي طازجة، وسمن بلدي فلاحي، وقشطة طبيعية، وتوابل بتتطحن طازة في مطبخنا قبل التحضير، علشان نقدم لحضراتكم سفرة تشرفكم في كل عزومة ومناسبة.
           </p>
 
           <div class="about-pillars">
@@ -382,8 +391,8 @@
                 </svg>
               </div>
               <div>
-                <h3 class="pillar-title">مكونات طبيعية منتقاة</h3>
-                <p class="pillar-desc">لحوم نعيمي بلدية، أسماك يومية طازجة، وتوابل عضوية مستوردة من مواطنها الأصلية.</p>
+                <h3 class="pillar-title">خير المزارع المصرية البلدي</h3>
+                <p class="pillar-desc">حمام وبط وفراخ بلدي، لحوم طازجة يوميًا، وسمن بلدي وقشطة فلاحي بطعم زمان الأصيل.</p>
               </div>
             </div>
 
@@ -394,8 +403,8 @@
                 </svg>
               </div>
               <div>
-                <h3 class="pillar-title">طهي بطيء على الحطب</h3>
-                <p class="pillar-desc">نعتمد جمر السمر والأفران الفخارية التقليدية لمنح الأطباق نكهة مدخنة أصيلة لا تُضاهى.</p>
+                <h3 class="pillar-title">طواجن فخار وشوي على الفحم</h3>
+                <p class="pillar-desc">تسوية متأنية في الطواجن الفخارية البلدي وشوي حي للكباب والكفتة على الفحم الطبيعي.</p>
               </div>
             </div>
 
@@ -406,32 +415,32 @@
                 </svg>
               </div>
               <div>
-                <h3 class="pillar-title">أجواء ملكية وخصوصية</h3>
-                <p class="pillar-desc">قاعات رحبة وتراس خارجي ساحر ومجالس عائلية خاصة مصممة لراحتكم وخصوصيتكم.</p>
+                <h3 class="pillar-title">قاعات خاصة للعائلات والمناسبات</h3>
+                <p class="pillar-desc">صالات رحبة وقاعات عائلية مستقلة بتصميم مصري راقٍ مع خدمة صف السيارات (Valet) أمام المطعم.</p>
               </div>
             </div>
           </div>
 
           <blockquote class="chef-quote">
-            <p>«سرّ المذاق الذي يبقى في الذاكرة هو الصدق في اختيار المكوّن، والكرم في التقديم كما لو كان كل ضيف في بيتنا.»</p>
-            <footer>— الشيف التنفيذي <strong>عبدالرحمن السليمان</strong></footer>
+            <p>«سر الأكلة المصرية اللي متتنسيش هو النفس الصادق، والسمن البلدي الأصلي، وكرم التقديم اللي يخلي كل ضيف يحس إنه في بيته.»</p>
+            <footer>— الشيف التنفيذي <strong>محمود عبد العزيز</strong></footer>
           </blockquote>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 3. TABBED MENU (قائمة الطعام) ==================== -->
+    <!-- ==================== 3. TABBED MENU (قائمة الطعام — 24 طبق مصري) ==================== -->
     <section class="section section-dark menu-section" id="menu" aria-labelledby="menu-title">
       <div class="container">
         <div class="section-header text-center reveal">
           <div class="section-eyebrow eyebrow-center">
             <span class="ornament-line" aria-hidden="true"></span>
-            <span>قائمة دار الضيافة</span>
+            <span>منيو دار الضيافة</span>
             <span class="ornament-line" aria-hidden="true"></span>
           </div>
-          <h2 id="menu-title" class="section-title">توليفة من <span class="gold-accent">أعرق المذاقات العربية</span></h2>
+          <h2 id="menu-title" class="section-title">قائمة <span class="gold-accent">المأكولات المصرية الفاخرة</span></h2>
           <p class="section-subtitle">
-            تُحضَّر جميع أطباقنا طازجة عند الطلب باستخدام مكونات حلال ١٠٠٪ وتوابل مطحونة يومياً في مطبخ الدار.
+            24 طبقًا مصريًا أصيلًا تُحضَّر طازجة يوميًا بالسمن البلدي الفلاحي وأجود اللحوم والطيور البلدي، وجميع الأسعار بالجنيه المصري.
           </p>
         </div>
 
@@ -493,7 +502,7 @@
           </div>
         </div>
 
-        <!-- Tab Panel 1: مقبلات (Appetizers) -->
+        <!-- Tab Panel 1: مقبلات (5 Egyptian Appetizers) -->
         <div
           id="panel-appetizers"
           class="menu-panel is-active"
@@ -502,25 +511,47 @@
           tabindex="0"
         >
           <div class="menu-grid">
+            <article class="menu-card menu-card-span-2">
+              <div class="menu-card-img">
+                <img
+                  src="assets/dishes/mahashi.svg"
+                  alt="محاشي مشكلة مصرية تشمل ورق عنب وكوسة وباذنجان وفلفل"
+                  width="880"
+                  height="660"
+                  loading="lazy"
+                  data-title="محاشي مشكلة مصرية"
+                  onerror="window.__darImgFallback(this)"
+                >
+                <span class="dish-tag">الأكثر طلبًا</span>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-head">
+                  <h3 class="dish-name">محاشي مشكلة (ورق عنب وكوسة وباذنجان وفلفل)</h3>
+                  <span class="dish-price">320 <small>جنيه</small></span>
+                </div>
+                <p class="dish-desc">تشكيلة محاشي مصرية ملفوفة يدويًا بخلطة الأرز المصري والخضرة الطازجة والصلصة المسبكة بالسمن البلدي ومرقة البط الغنية.</p>
+              </div>
+            </article>
+
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1637949385162-e416fb15b2ce?auto=format&fit=crop&w=640&q=80"
-                  alt="حمص دار الضيافة بزيت الزيتون البكر والسماق"
+                  alt="سلطة بابا غنوج مشوي بالطحينة البلدي وزيت الزيتون"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="حمص دار الضيافة الملكي"
+                  data-title="بابا غنوج بالطحينة البلدي"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">الأكثر طلباً</span>
+                <span class="dish-tag tag-veg">نباتي</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">حمص دار الضيافة بالزيت البكر</h3>
-                  <span class="dish-price">٤٢ <small>ر.س</small></span>
+                  <h3 class="dish-name">بابا غنوج مشوي بالطحينة البلدي</h3>
+                  <span class="dish-price">145 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">حمص كريمي مخفوق بالطحينة الحجرية وعصير الليمون، مُزيّن بزيت الزيتون البكر المعصور على البارد والسماق والصنوبر المحمّص.</p>
+                <p class="dish-desc">باذنجان رومي مشوي على الفحم ومخفوق مع الطحينة البيضاء البلدي والثوم والكمون وعصير الليمون وزيت الزيتون، يُقدم مع عيش بلدي ساخن.</p>
               </div>
             </article>
 
@@ -528,21 +559,21 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1547058881-aa0edd92aab3?auto=format&fit=crop&w=640&q=80"
-                  alt="أقراص الفلافل والكبة المقرمشة مع المخللات والأعشاب"
+                  alt="طعمية مصرية مقرمشة بالسمسم والكزبرة مع الطحينة"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="مقرمشات الدار الشامية"
+                  data-title="طعمية مصرية محشية بالسمسم"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag tag-veg">تراثي</span>
+                <span class="dish-tag tag-veg">أصيل</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">مقرمشات الدار الشامية والطحينة</h3>
-                  <span class="dish-price">٤٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">طعمية مصرية محشية بالسمسم والكزبرة</h3>
+                  <span class="dish-price">130 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">أقراص ذهبية مقرمشة محضّرة بالسمسم والكزبرة الطازجة، تُقدَّم ساخنة مع صلصة الطراطور بالسمسم والمخللات البيتية والخبز العربي.</p>
+                <p class="dish-desc">أقراص طعمية مصرية ذهبية من الفول المدشوش والكرات والكزبرة الخضراء، محشية خلطة محمصة ومغطاة بالسمسم مع الطحينة والمخلل البلدي.</p>
               </div>
             </article>
 
@@ -550,21 +581,21 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=640&q=80"
-                  alt="فتوش البستان بالخضروات الطازجة والجبن والزيتون"
+                  alt="سلطة بلدي مصرية طازجة بالجبنة القريش والزيتون"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="فتوش البستان بدبس الرمان"
+                  data-title="سلطة بلدي مصرية بالدقة"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag tag-veg">نباتي</span>
+                <span class="dish-tag tag-veg">طازج</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">فتوش البستان بدبس الرمان</h3>
-                  <span class="dish-price">٤٥ <small>ر.س</small></span>
+                  <h3 class="dish-name">سلطة بلدي مصرية بالدقة والجبنة</h3>
+                  <span class="dish-price">120 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">أوراق البقلة والنعناع والخضار البستانية مع الزيتون والجبن البلدي ورقائق الخبز المحمّص، متبّلة بدبس الرمان المعتّق والسماق الجبلي.</p>
+                <p class="dish-desc">طماطم وخيار وجرجير وبصل أحمر وفلفل ألوان مع مكعبات الجبنة البلدي والزيتون، متبلة بدقة الكمون والكزبرة والليمون الطازج.</p>
               </div>
             </article>
 
@@ -572,70 +603,27 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=640&q=80"
-                  alt="صحن مازة مشكلة ساخنة وباردة مع تغميسة الطحينة"
+                  alt="تشكيلة ممبار بلدي محمر وسمبوسك مقرمشة مع صوص الطحينة"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="تشكيلة مازة الشيف المشكلة"
+                  data-title="ممبار بلدي محمر وسمبوسك"
                   onerror="window.__darImgFallback(this)"
                 >
                 <span class="dish-tag">اختيار الشيف</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">تشكيلة مازة الشيف المشكلة</h3>
-                  <span class="dish-price">٦٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">ممبار بلدي محمر وسمبوسك مشكلة</h3>
+                  <span class="dish-price">240 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">لوحة غنية تجمع شرائح الدجاج المتبّل على الصاج وأقراص المقرمشات الشامية والخضروات الطازجة مع تغميسة الطحينة ودبس الرمان.</p>
-              </div>
-            </article>
-
-            <article class="menu-card">
-              <div class="menu-card-img">
-                <img
-                  src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=640&q=80"
-                  alt="طاجن الخضروات المتبلة بالزعفران في وعاء خزفي مزخرف"
-                  width="640"
-                  height="480"
-                  loading="lazy"
-                  data-title="فخارة الخضار بالزعفران"
-                  onerror="window.__darImgFallback(this)"
-                >
-              </div>
-              <div class="menu-card-body">
-                <div class="menu-card-head">
-                  <h3 class="dish-name">فخارة الخضار المسبّكة بالزعفران</h3>
-                  <span class="dish-price">٥٤ <small>ر.س</small></span>
-                </div>
-                <p class="dish-desc">خضروات موسمية مطهوة ببطء في الفخار مع الكزبرة والثوم المحمّر والليمون المخلل ولمسة من خيوط الزعفران وزيت الزيتون.</p>
-              </div>
-            </article>
-
-            <article class="menu-card">
-              <div class="menu-card-img">
-                <img
-                  src="https://images.unsplash.com/photo-1542528180-a1208c5169a5?auto=format&fit=crop&w=640&q=80"
-                  alt="طبق التين المشوي مع الخضار المحمصة والأعشاب"
-                  width="640"
-                  height="480"
-                  loading="lazy"
-                  data-title="سلطة التين المشوي والعسل"
-                  onerror="window.__darImgFallback(this)"
-                >
-                <span class="dish-tag">موسمي فاخر</span>
-              </div>
-              <div class="menu-card-body">
-                <div class="menu-card-head">
-                  <h3 class="dish-name">سلطة التين المشوي والعسل الجبلي</h3>
-                  <span class="dish-price">٥٨ <small>ر.س</small></span>
-                </div>
-                <p class="dish-desc">ثمار التين الطازجة مع القرع المحمّص والبرغل المتبّل بالزعتر البري، تُتوَّج بقطرات من عسل السدر الجبلي والجوز المحمّص.</p>
+                <p class="dish-desc">أصابع ممبار مصري محمر بالسمن البلدي مع سمبوسك مقرمشة محشية باللحمة المفرومة المعصجة والجبنة، تُقدم مع صوص الطحينة والبقدونس.</p>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- Tab Panel 2: أطباق رئيسية (Main Courses) -->
+        <!-- Tab Panel 2: أطباق رئيسية (7 Egyptian Mains & Tagines) -->
         <div
           id="panel-mains"
           class="menu-panel"
@@ -645,139 +633,163 @@
           hidden
         >
           <div class="menu-grid">
+            <article class="menu-card menu-card-royal">
+              <div class="menu-card-img">
+                <img
+                  src="assets/dishes/royal-feast.svg"
+                  alt="وليمة دار الضيافة المصرية الملكية تضم حمام وبط ومحاشي وملوخية وأرز معمر"
+                  width="880"
+                  height="660"
+                  loading="lazy"
+                  data-title="وليمة دار الضيافة المصرية الملكية"
+                  onerror="window.__darImgFallback(this)"
+                >
+                <span class="dish-tag">تكفي 4-5 ضيوف</span>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-head">
+                  <h3 class="dish-name">وليمة دار الضيافة المصرية الملكية</h3>
+                  <span class="dish-price">2850 <small>جنيه</small></span>
+                </div>
+                <p class="dish-desc">سفرة ملكية متكاملة تشمل حمام وبط ومحاشي وملوخية وأرز معمر بالقشطة الفلاحي، تكفي 4-5 ضيوف وتُقدم ساخنة مع العيش البلدي والسلطات.</p>
+              </div>
+            </article>
+
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=640&q=80"
-                  alt="مشويات دار الضيافة الملكية المشكلة على الفحم"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/hamam-mahshi.svg"
+                  alt="حمام محشي بالفريك على الطريقة المصرية ومحمر بالسمن البلدي"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="مشويات دار الضيافة الملكية"
+                  data-title="حمام محشي بالفريك"
                   onerror="window.__darImgFallback(this)"
                 >
                 <span class="dish-tag">توقيع الدار</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">مشويات دار الضيافة الملكية</h3>
-                  <span class="dish-price">١٦٥ <small>ر.س</small></span>
+                  <h3 class="dish-name">حمام محشي بالفريك على الطريقة المصرية</h3>
+                  <span class="dish-price">485 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">تشكيلة فاخرة من كباب الضأن البلدي، وأوصال اللحم المتبّل، وشيش طاووق على جمر السمر، مع الباذنجان المشوي والثومية والخبز الحار.</p>
+                <p class="dish-desc">جوز حمام بلدي محشي فريك صعيدي أخضر مطبوخ بالكبد والقوانص والبصل المفروم والبهارات، ومحمر في السمن البلدي مع اللوز المحمص.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=640&q=80"
-                  alt="صينية المندي الملكي بالأرز المبهر والمكسرات"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/molokhia-chicken.svg"
+                  alt="ملوخية خضراء مصرية بالفراخ البلدي المحمرة وأرز بالشعرية"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="مندي الضأن النعيمي بالزعفران"
+                  data-title="ملوخية بالفراخ البلدي"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">الأكثر طلباً</span>
+                <span class="dish-tag">الأكثر طلبًا</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">مندي الضأن النعيمي بالزعفران</h3>
-                  <span class="dish-price">١٥٥ <small>ر.س</small></span>
+                  <h3 class="dish-name">ملوخية بالفراخ البلدي مع أرز بالشعرية</h3>
+                  <span class="dish-price">395 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">لحم ضأن نعيمي بلدي مطهو ببطء في التنور الأرضي حتى يذوب طراوة، يُقدَّم فوق أرز البسمتي المعتّق بالزعفران واللوز والزبيب المحمّص.</p>
+                <p class="dish-desc">طاجن ملوخية خضراء طازجة بطشة الثوم والكزبرة في السمن البلدي، يُقدم مع نصف فرخة بلدي محمرة وأرز مصري مفلفل بالشعرية الذهبية.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=640&q=80"
-                  alt="أسياخ أوصال الكباب البلدي المشوي مع الطماطم"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/tagine-akkawi.svg"
+                  alt="طاجن عكاوي مصري في الفخار بالبصل المكرمل"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="أوصال اللحم البلدي المشوي"
+                  data-title="طاجن عكاوي بالبصل المكرمل"
                   onerror="window.__darImgFallback(this)"
                 >
+                <span class="dish-tag tag-clay">طاجن فخار</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">أوصال اللحم البلدي المشوي</h3>
-                  <span class="dish-price">١٢٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">طاجن عكاوي بالبصل المكرمل</h3>
+                  <span class="dish-price">650 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">مكعبات فيليه الضأن الطرية منقوعة في خلطة البصل والفلفل الأسود وزيت الزيتون، مشوية على الفحم مع الطماطم المشوية والبصل بالسماق.</p>
+                <p class="dish-desc">قطع عكاوي بلدي مطهية على نار هادئة لساعات في طاجن فخار مع البصل المكرمل وجوزة الطيب والبهارات المصرية، تُقدم مع أرز أبيض ساخن.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=640&q=80"
-                  alt="كبسة الزعفران الملكية في القدر النحاسي"
+                  src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=640&q=80"
+                  alt="كباب وكفتة مصرية مشوية على الفحم مع الخضار المشوي والسلطات"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="كبسة الزعفران في القدر النحاسي"
+                  data-title="كباب وكفتة مشوية على الفحم"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">تراثي أصيل</span>
+                <span class="dish-tag">مشويات الفحم</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">كبسة الزعفران في القدر النحاسي</h3>
-                  <span class="dish-price">١٣٥ <small>ر.س</small></span>
+                  <h3 class="dish-name">كباب وكفتة مشوية على الفحم</h3>
+                  <span class="dish-price">720 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">أرز عنبر طويل الحبة مطهو بمرق اللحم الغني والهيل والقرفة واللومي العُماني، يُقدَّم في قدر نحاسي دافئ مع صلصة الدقوس الحارة.</p>
+                <p class="dish-desc">تشكيلة كباب بتلو وضأن بلدي طري مع أصابع الكفتة الحاتي المتبلة على الفحم الطبيعي، تُقدم مع الباذنجان والفلفل المشوي والطحينة والعيش البلدي.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=640&q=80"
-                  alt="أسياخ شيش طاووق مشوية على الجمر المتوهج"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/duck-roz-meammar.svg"
+                  alt="بط محمر ذهبي مع طاجن أرز معمر بالقشطة الفلاحي"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="شيش طاووق باللبن والهيل"
+                  data-title="بط محمر مع أرز معمر"
                   onerror="window.__darImgFallback(this)"
                 >
+                <span class="dish-tag">ولائم فاخرة</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">شيش طاووق متبّل باللبن والهيل</h3>
-                  <span class="dish-price">١١٠ <small>ر.س</small></span>
+                  <h3 class="dish-name">بط محمر مع أرز معمر</h3>
+                  <span class="dish-price">890 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">صدور دجاج طازجة متبّلة لمدة ٢٤ ساعة باللبن الرائب والثوم والهيل الأخضر وبشر الليمون، مشوية على الجمر وتُقدَّم مع الثومية الكريمية.</p>
+                <p class="dish-desc">نصف بطة بلدي متبلة ومحمرة في الفرن بالسمن البلدي حتى القرمشة الذهبية، تُقدم بجانب طاجن أرز معمر فلاحي بالحليب والقشطة البلدي.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=640&q=80"
-                  alt="فيليه سمك مشوي بالأعشاب والليمون"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/fattah-moza.svg"
+                  alt="فتة موزة ضأن مصرية بالخل والثوم والعيش المحمص"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="فيليه الصيادية البحري المشوي"
+                  data-title="فتة موزة ضأن بالخل والثوم"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">بحري طازج</span>
+                <span class="dish-tag">أكلة الملوك</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">فيليه الصيادية البحري المشوي</h3>
-                  <span class="dish-price">١٤٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">فتة موزة ضأن بالخل والثوم</h3>
+                  <span class="dish-price">780 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">شريحة سمك طازجة مشوية بزبدة الأعشاب والكمون والليمون الطازج، تُقدَّم مع خضار سوتيه وصلصة الطحينة بالكزبرة والصنوبر.</p>
+                <p class="dish-desc">موزة ضأن بلدي دايبة مطهوة في مرقتها الغنية، تعلو طبقات العيش البلدي المحمص بالسمن والأرز المصري وصلصة الطماطم بطشة الخل والثوم.</p>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- Tab Panel 3: حلويات (Desserts) -->
+        <!-- Tab Panel 3: حلويات (6 Egyptian Desserts) -->
         <div
           id="panel-desserts"
           class="menu-panel"
@@ -790,43 +802,44 @@
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1598110750624-207050c4f28c?auto=format&fit=crop&w=640&q=80"
-                  alt="بقلاوة ملكية ذهبية محشوة بالفستق الحلبي"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/umm-ali.svg"
+                  alt="طاجن أم علي مصري ساخن بالمكسرات والقشطة الفلاحي"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="بقلاوة ملكية بالفستق الحلبي"
+                  data-title="أم علي بالمكسرات والقشطة"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">الأكثر طلباً</span>
+                <span class="dish-tag">الأكثر طلبًا</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">بقلاوة ملكية بالفستق الحلبي</h3>
-                  <span class="dish-price">٥٦ <small>ر.س</small></span>
+                  <h3 class="dish-name">أم علي بالمكسرات والقشطة</h3>
+                  <span class="dish-price">185 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">طبقات رقيقة مقرمشة من العجين المورّق بالسمن البلدي، محشوة بسخاء بالفستق الحلبي الأخضر الفاخر ومُسقاة بقطر ماء الزهر والعسل.</p>
+                <p class="dish-desc">طاجن فخار ساخن من رقائق الملفيه المخبوزة بالحليب الطازج ووش القشطة الفلاحي المحمر، غني بالفستق واللوز والبندق والزبيب الذهبي.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=640&q=80"
-                  alt="فطائر القشطة البلدية مع البرتقال والعسل"
-                  width="640"
-                  height="480"
+                  src="assets/dishes/kunafa-mango.svg"
+                  alt="كنافة مصرية مقرمشة بالمانجو الطازجة والقشطة"
+                  width="880"
+                  height="660"
                   loading="lazy"
-                  data-title="فطائر القشطة البلدية بزهر البرتقال"
+                  data-title="كنافة بالمانجو"
                   onerror="window.__darImgFallback(this)"
                 >
+                <span class="dish-tag">توقيع الحلواني</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">فطائر القشطة البلدية بزهر البرتقال</h3>
-                  <span class="dish-price">٥٢ <small>ر.س</small></span>
+                  <h3 class="dish-name">كنافة بالمانجو</h3>
+                  <span class="dish-price">210 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">رقائق دافئة محشوة بالقشطة البلدية الطازجة، تُقدَّم مع شرائح البرتقال المعسّل وخيوط العسل الجبلي والمكسرات المجروشة.</p>
+                <p class="dish-desc">طبقات كنافة ذهبية محمصة بالسمن البلدي تتوسطها كريمة القشطة المخملية وقطع المانجو المصري العويس الطازجة ورشة فستق مجروش.</p>
               </div>
             </article>
 
@@ -834,43 +847,42 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=640&q=80"
-                  alt="كؤوس مهلبية الورد الدمشقي المزينة بالفواكه الحمراء"
+                  alt="أرز باللبن بالمستكة والقشطة الفلاحي والفواكه"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="مهلبية الورد الدمشقي والمستكة"
+                  data-title="أرز باللبن بالقشطة والمستكة"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">خفيف ومنعش</span>
+                <span class="dish-tag">كلاسيكي</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">مهلبية الورد الدمشقي والمستكة</h3>
-                  <span class="dish-price">٤٤ <small>ر.س</small></span>
+                  <h3 class="dish-name">أرز باللبن بالقشطة الفلاحي والمستكة</h3>
+                  <span class="dish-price">155 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">حلوى حليبية مخملية مطهوة بالمستكة اليونانية الأصيلة وماء الورد الدمشقي، مُزيّنة بالفواكه الطازجة ورشة من الفستق الناعم.</p>
+                <p class="dish-desc">أرز باللبن كريمي مطبوخ بالحليب كامل الدسم والمستكة الأصلي والفانيليا، يُقدم باردًا مع طبقة قشطة بلدي غنية ومكسرات وفواكه موسمية.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=640&q=80"
-                  alt="بوظة عربية بالقشطة مع دبس التمر"
+                  src="https://images.unsplash.com/photo-1598110750624-207050c4f28c?auto=format&fit=crop&w=640&q=80"
+                  alt="جلاش وبقلاوة مصرية مورقة بالسمن البلدي والفستق"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="بوظة عربية بالقشطة ودبس التمر"
+                  data-title="جلاش وبقلاوة بالسمن البلدي"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">توقيع الحلواني</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">بوظة عربية بالقشطة ودبس التمر</h3>
-                  <span class="dish-price">٤٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">جلاش وبقلاوة مصرية بالسمن البلدي</h3>
+                  <span class="dish-price">195 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">بوظة عربية تقليدية مدقوقة بالسحلب والمستكة، تُقدَّم مع رقائق الويفر المقرمشة وصوص دبس التمر السكري والكراميل الدافئ.</p>
+                <p class="dish-desc">أصابع جلاش وبقلاوة مورقة ومقرمشة بالسمن البلدي الفلاحي، محشية مكسرات مشكلة ومسقية شربات خفيف بعسل النحل الطبيعي.</p>
               </div>
             </article>
 
@@ -878,48 +890,48 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=640&q=80"
-                  alt="كيكة التمر والقرفة متعددة الطبقات بكريمة الهيل"
+                  alt="كيكة البلح والقرفة بكريمة القشطة المصرية"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="كيكة التمر والقرفة بكريمة الهيل"
+                  data-title="تورتة البلح الأسواني والقرفة"
                   onerror="window.__darImgFallback(this)"
                 >
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">كيكة التمر والقرفة بكريمة الهيل</h3>
-                  <span class="dish-price">٥٤ <small>ر.س</small></span>
+                  <h3 class="dish-name">تورتة البلح الأسواني والقرفة بالكريمة</h3>
+                  <span class="dish-price">175 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">طبقات إسفنجية غنية بتمر الخلاص الفاخر والقرفة السيلانية، تتخللها كريمة مخفوقة بعبق الهيل وتُزيَّن بأعواد الشوكولاتة الداكنة.</p>
+                <p class="dish-desc">طبقات كيكة دافئة بالبلح الأسواني والقرفة، محشية ومغلفة بكريمة الحبهان الخفيفة ورقائق الشوكولاتة الداكنة.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1579372786545-d24232daf58c?auto=format&fit=crop&w=640&q=80"
-                  alt="حامل ضيافة يضم تشكيلة حلويات فاخرة"
+                  src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=640&q=80"
+                  alt="آيس كريم قشطة بلدي مع صوص الكراميل والعسل"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="منصة حلويات الضيافة الملكية"
+                  data-title="بوظة قشطة بلدي بالعسل والكراميل"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">للمشاركة</span>
+                <span class="dish-tag">منعش</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">منصة حلويات الضيافة الملكية</h3>
-                  <span class="dish-price">٧٥ <small>ر.س</small></span>
+                  <h3 class="dish-name">آيس كريم قشطة بلدي بالعسل والكراميل</h3>
+                  <span class="dish-price">165 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">تشكيلة منتقاة بعناية من إبداعات حلواني الدار تجمع النكهات الشرقية بلمسات الباتيسري الفاخر، مثالية للمشاركة على المائدة مع القهوة.</p>
+                <p class="dish-desc">آيس كريم قشطة مصري غني بالمستكة، يُقدم مع بسكويت الويفر المقرمش وخيوط الكراميل وعسل النحل الجبلي.</p>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- Tab Panel 4: مشروبات (Beverages) -->
+        <!-- Tab Panel 4: مشروبات (6 Egyptian Beverages) -->
         <div
           id="panel-drinks"
           class="menu-panel"
@@ -933,65 +945,43 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=640&q=80"
-                  alt="فنجان قهوة عربية مختصة بالهيل والزعفران"
+                  alt="فنجان قهوة تركي مصرية محوجة بوش غني"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="قهوة الضيافة بالهيل والزعفران"
+                  data-title="قهوة تركي مصرية محوجة"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">رمز الكرم</span>
+                <span class="dish-tag">مزاج مصري</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">قهوة الضيافة بالهيل والزعفران</h3>
-                  <span class="dish-price">٣٤ <small>ر.س</small></span>
+                  <h3 class="dish-name">قهوة تركي مصرية محوجة بالحبهان</h3>
+                  <span class="dish-price">95 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">بن خولاني محمّص بعناية ومُحضَّر بالهيل الأخضر الفاخر وخيوط الزعفران والقرنفل، يُقدَّم مع حبات تمر السكري الملكي والطحينة.</p>
+                <p class="dish-desc">بن محمص ومطحون طازج بتحويجة دار الضيافة الخاصة بالحبهان وجوزة الطيب والمستكة، مستوية على الرمل بوش تقيل ومظبوطة على طلبك.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=640&q=80"
-                  alt="كوب شاي العنبر العربي محاط بالتوابل العطرية والهيل والورد"
+                  src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=640&q=80"
+                  alt="كوب شاي كشري مصري بالنعناع الأخضر"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="شاي العنبر بالتوابل والورد"
+                  data-title="شاي كشري مصري بالنعناع"
                   onerror="window.__darImgFallback(this)"
                 >
-                <span class="dish-tag">الأكثر طلباً</span>
+                <span class="dish-tag">الأكثر طلبًا</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">شاي العنبر العربي بالتوابل والورد</h3>
-                  <span class="dish-price">٢٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">شاي كشري مصري بالنعناع الأخضر</h3>
+                  <span class="dish-price">75 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">أوراق شاي سيلاني أولى مخمّرة على نار هادئة مع أعواد القرفة وبراعم الورد المجفف وحبات الهيل، لمذاق دافئ يعقب الولائم.</p>
-              </div>
-            </article>
-
-            <article class="menu-card">
-              <div class="menu-card-img">
-                <img
-                  src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=640&q=80"
-                  alt="كأس ليمون مثلج بأوراق النعناع الطازج"
-                  width="640"
-                  height="480"
-                  loading="lazy"
-                  data-title="ليمون بالنعناع البستاني وماء الزهر"
-                  onerror="window.__darImgFallback(this)"
-                >
-                <span class="dish-tag tag-veg">منعش</span>
-              </div>
-              <div class="menu-card-body">
-                <div class="menu-card-head">
-                  <h3 class="dish-name">ليمون بالنعناع البستاني وماء الزهر</h3>
-                  <span class="dish-price">٣٢ <small>ر.س</small></span>
-                </div>
-                <p class="dish-desc">عصير ليمون طازج يُخفق مع أوراق النعناع البستاني المقطوف يومياً والثلج المجروش وقطرات من ماء الزهر الشامي الفوّاح.</p>
+                <p class="dish-desc">كوباية شاي مصري أصيل بلونه الكهرماني الصافي مع عود نعناع بلدي أخضر مقطوف طازة، أحلى ختام بعد السفرة المصرية.</p>
               </div>
             </article>
 
@@ -999,41 +989,43 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=640&q=80"
-                  alt="كؤوس شراب الكركديه والجلاب المثلج مع النعناع والفواكه"
+                  alt="كأس كركديه أسواني مثلج مع أوراق النعناع"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="كركديه وجلاب مثلج بالرمان"
+                  data-title="كركديه أسواني مثلج"
                   onerror="window.__darImgFallback(this)"
                 >
+                <span class="dish-tag tag-veg">طبيعي 100%</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">كركديه وجلاب مثلج بالرمان</h3>
-                  <span class="dish-price">٣٦ <small>ر.س</small></span>
+                  <h3 class="dish-name">كركديه أسواني مثلج</h3>
+                  <span class="dish-price">110 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">مزيج ياقوتي بارد من زهور الكركديه المنقوعة وخلاصة الرمان الطبيعي وماء الورد، يُقدَّم مع أوراق النعناع وشرائح الحمضيات.</p>
+                <p class="dish-desc">زهور كركديه أسواني طبيعية منقوعة على البارد للحفاظ على نكهتها الغنية ولونها الياقوتي، تُقدم مثلجة ومنعشة مع أوراق النعناع.</p>
               </div>
             </article>
 
             <article class="menu-card">
               <div class="menu-card-img">
                 <img
-                  src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=640&q=80"
-                  alt="إبريق شاي خزفي تقليدي على صينية خشبية"
+                  src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=640&q=80"
+                  alt="كأس ليمون بالنعناع البلدي الطازج والثلج"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="إبريق الشاي الأخضر بالنعناع المغربي"
+                  data-title="ليمون بالنعناع البلدي الطازج"
                   onerror="window.__darImgFallback(this)"
                 >
+                <span class="dish-tag tag-veg">منعش</span>
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">إبريق الشاي الأخضر بالنعناع المغربي</h3>
-                  <span class="dish-price">٣٥ <small>ر.س</small></span>
+                  <h3 class="dish-name">ليمون بالنعناع البلدي الطازج</h3>
+                  <span class="dish-price">115 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">إبريق ضيافة كامل من الشاي الأخضر الفاخر مع حزمة نعناع طازج، يُسكب على الطريقة الأصيلة ويُحلى حسب رغبتكم.</p>
+                <p class="dish-desc">ليمون بلدي بنزهير معصور طازج ومضروب مع أوراق النعناع الأخضر والثلج المجروش لانتعاش فوري مع المشويات والطواجن.</p>
               </div>
             </article>
 
@@ -1041,20 +1033,41 @@
               <div class="menu-card-img">
                 <img
                   src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=640&q=80"
-                  alt="كأس عصير المانجو والزعفران الطازج المثلج"
+                  alt="كأس عصير مانجو إسماعلاوي طبيعي طازج"
                   width="640"
                   height="480"
                   loading="lazy"
-                  data-title="رحيق المانجو والزعفران الطازج"
+                  data-title="عصير مانجو إسماعلاوي طازج"
                   onerror="window.__darImgFallback(this)"
                 >
               </div>
               <div class="menu-card-body">
                 <div class="menu-card-head">
-                  <h3 class="dish-name">رحيق المانجو والزعفران الطازج</h3>
-                  <span class="dish-price">٣٨ <small>ر.س</small></span>
+                  <h3 class="dish-name">عصير مانجو إسماعلاوي طبيعي طازج</h3>
+                  <span class="dish-price">140 <small>جنيه</small></span>
                 </div>
-                <p class="dish-desc">عصير مانجو طبيعي ١٠٠٪ ممزوج مع شراب الزعفران البارد وعصرة ليمون خفيفة تمنح توازناً استثنائياً بين الحلاوة والانتعاش.</p>
+                <p class="dish-desc">عصير مانجو مصري زبدة وعويس طبيعي 100% بقوام تقيل وطعم غني بدون أي إضافات صناعية.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card-img">
+                <img
+                  src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=640&q=80"
+                  alt="شاي مصري بالتوابل الدافئة والقرفة والقرنفل"
+                  width="640"
+                  height="480"
+                  loading="lazy"
+                  data-title="شاي دار الضيافة بالقرفة والقرنفل"
+                  onerror="window.__darImgFallback(this)"
+                >
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-head">
+                  <h3 class="dish-name">شاي دار الضيافة بالقرفة والقرنفل</h3>
+                  <span class="dish-price">90 <small>جنيه</small></span>
+                </div>
+                <p class="dish-desc">مزيج دافئ من الشاي الأسود الفاخر مع أعواد القرفة وحبات القرنفل والحبهان، يُقدم ساخنًا برائحة عطرية مميزة.</p>
               </div>
             </article>
           </div>
@@ -1068,12 +1081,12 @@
         <div class="section-header text-center reveal">
           <div class="section-eyebrow eyebrow-center">
             <span class="ornament-line" aria-hidden="true"></span>
-            <span>جواهر المائدة</span>
+            <span>فخر المائدة المصرية</span>
             <span class="ornament-line" aria-hidden="true"></span>
           </div>
           <h2 id="featured-title" class="section-title">أطباق <span class="gold-text-dark">دار الضيافة المميزة</span></h2>
           <p class="section-subtitle section-subtitle-dark">
-            إبداعات خاصة صممها الشيف التنفيذي لتكون عنواناً للولائم العائلية واستقبال كبار الضيوف.
+            تشكيلة مختارة من أشهر ولائمنا المصرية الفاخرة للعزومات العائلية واستقبال الضيوف في مدينة نصر.
           </p>
         </div>
 
@@ -1082,35 +1095,35 @@
           <article class="featured-card reveal">
             <div class="featured-media">
               <img
-                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=82"
-                alt="وليمة دار الضيافة الملكية المشكلة على حطب السمر"
-                width="900"
-                height="620"
+                src="assets/dishes/royal-feast.svg"
+                alt="وليمة دار الضيافة المصرية الملكية تضم حمام وبط ومحاشي وملوخية وأرز معمر"
+                width="880"
+                height="660"
                 loading="lazy"
-                data-title="وليمة دار الضيافة الملكية"
+                data-title="وليمة دار الضيافة المصرية الملكية"
                 onerror="window.__darImgFallback(this)"
               >
-              <span class="featured-ribbon">الأعلى تقييماً ★ ٤.٩</span>
+              <span class="featured-ribbon">الأعلى تقييمًا ★ 4.9</span>
             </div>
             <div class="featured-content">
               <div class="featured-meta">
-                <span>تكفي ٣ – ٤ ضيوف</span>
+                <span>تكفي 4 – 5 ضيوف</span>
                 <span aria-hidden="true">•</span>
-                <span>شواء على حطب السمر</span>
+                <span>حمام وبط ومحاشي وملوخية وأرز معمر</span>
               </div>
-              <h3 class="featured-name">وليمة دار الضيافة الملكية المشكلة</h3>
+              <h3 class="featured-name">وليمة دار الضيافة المصرية الملكية</h3>
               <p class="featured-desc">
-                ١.٢ كجم من نخبة المشويات البلدية: ريش الضأن المتبّلة، وكباب الحلبي بالفستق، وأوصال الفيليه، وشيش الطاووق، تُقدَّم مع مازة مشوية ساخنة وخبز التنور الطازج.
+                العزومة المصرية على أصولها: بط بلدي محمر، وحمام محشي بالفريك، وتشكيلة محاشي مشكلة، وطاجن ملوخية خضراء بطشة السمن البلدي، مع طاجن أرز معمر بالقشطة الفلاحي.
               </p>
               <div class="featured-footer">
                 <div class="featured-price-box">
                   <span class="price-caption">السعر</span>
-                  <strong class="featured-price">٣٢٠ <small>ر.س</small></strong>
+                  <strong class="featured-price">2850 <small>جنيه</small></strong>
                 </div>
                 <button
                   type="button"
                   class="btn btn-dark-gold reserve-dish-btn"
-                  data-dish="وليمة دار الضيافة الملكية المشكلة"
+                  data-dish="وليمة دار الضيافة المصرية الملكية"
                 >
                   اطلب مع الحجز
                 </button>
@@ -1122,35 +1135,35 @@
           <article class="featured-card reveal">
             <div class="featured-media">
               <img
-                src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=82"
-                alt="صينية المندي النعيمي بالزعفران والمكسرات"
-                width="900"
-                height="620"
+                src="assets/dishes/duck-roz-meammar.svg"
+                alt="بط محمر بالسمن البلدي مع طاجن أرز معمر بالقشطة"
+                width="880"
+                height="660"
                 loading="lazy"
-                data-title="صينية المندي النعيمي الملكية"
+                data-title="بط محمر مع أرز معمر"
                 onerror="window.__darImgFallback(this)"
               >
-              <span class="featured-ribbon">تحضير بطيء ٦ ساعات</span>
+              <span class="featured-ribbon">قشطة فلاحي وسمن بلدي</span>
             </div>
             <div class="featured-content">
               <div class="featured-meta">
-                <span>تكفي ٣ – ٤ ضيوف</span>
+                <span>تحضير طازج بالفرن</span>
                 <span aria-hidden="true">•</span>
-                <span>زعفران أصلي</span>
+                <span>نكهة ريفية ملكية</span>
               </div>
-              <h3 class="featured-name">صينية المندي النعيمي الملكية</h3>
+              <h3 class="featured-name">بط محمر مع أرز معمر</h3>
               <p class="featured-desc">
-                كتف ضأن نعيمي كامل مُعتَّق بخلطة البهارات السبعة ومطهو في تنور فخاري مغلق، يتربع على أرز البسمتي المعطّر بماء الورد والزعفران واللوز والصنوبر المقلي بالسمن البلدي.
+                بط بلدي متبل بخلطة البصل والحبهان وجوزة الطيب ومحمر في السمن البلدي الفلاحي، يُقدم ساخنًا مع طاجن الفخار للأرز المعمر بوش القشطة الذهبي والمرقة الصافية.
               </p>
               <div class="featured-footer">
                 <div class="featured-price-box">
                   <span class="price-caption">السعر</span>
-                  <strong class="featured-price">٢٩٠ <small>ر.س</small></strong>
+                  <strong class="featured-price">890 <small>جنيه</small></strong>
                 </div>
                 <button
                   type="button"
                   class="btn btn-dark-gold reserve-dish-btn"
-                  data-dish="صينية المندي النعيمي الملكية"
+                  data-dish="بط محمر مع أرز معمر"
                 >
                   اطلب مع الحجز
                 </button>
@@ -1162,35 +1175,35 @@
           <article class="featured-card reveal">
             <div class="featured-media">
               <img
-                src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=82"
-                alt="شرائح لحم الضأن المدخن والمحمر بالأعشاب الجبلية"
-                width="900"
-                height="620"
+                src="assets/dishes/hamam-mahshi.svg"
+                alt="حمام محشي بالفريك على الطريقة المصرية"
+                width="880"
+                height="660"
                 loading="lazy"
-                data-title="مدخن الضأن بدبس الرمان والأعشاب"
+                data-title="حمام محشي بالفريك على الطريقة المصرية"
                 onerror="window.__darImgFallback(this)"
               >
               <span class="featured-ribbon">توقيع الشيف التنفيذي</span>
             </div>
             <div class="featured-content">
               <div class="featured-meta">
-                <span>يكفي شخصين</span>
+                <span>فريك صعيدي أصلي</span>
                 <span aria-hidden="true">•</span>
-                <span>تقطيع على المائدة</span>
+                <span>تحمير بالسمن البلدي</span>
               </div>
-              <h3 class="featured-name">مدخّن الضأن بدبس الرمان والأعشاب</h3>
+              <h3 class="featured-name">حمام محشي بالفريك على الطريقة المصرية</h3>
               <p class="featured-desc">
-                قطعية فاخرة مُدخّنة على خشب الزيتون ومطليّة بطبقة لامعة من دبس الرمان والعسل الجبلي وإكليل الجبل، تُقطَّع مباشرة أمامكم وتُقدَّم مع الأرز المبهر وصلصة المرق المعتّق.
+                جوز حمام بلدي مختار بعناية ومحشي فريك صعيدي مفلفل ومتبل بالقرفة والفلفل الأسود والكبد والقوانص، متحمر بلون ذهبي مقرمش ومُزين بالمكسرات المحمصة.
               </p>
               <div class="featured-footer">
                 <div class="featured-price-box">
                   <span class="price-caption">السعر</span>
-                  <strong class="featured-price">٢١٠ <small>ر.س</small></strong>
+                  <strong class="featured-price">485 <small>جنيه</small></strong>
                 </div>
                 <button
                   type="button"
                   class="btn btn-dark-gold reserve-dish-btn"
-                  data-dish="مدخّن الضأن بدبس الرمان والأعشاب"
+                  data-dish="حمام محشي بالفريك على الطريقة المصرية"
                 >
                   اطلب مع الحجز
                 </button>
@@ -1210,9 +1223,9 @@
             <span>جولة بصرية</span>
             <span class="ornament-line" aria-hidden="true"></span>
           </div>
-          <h2 id="gallery-title" class="section-title">لمحات من <span class="gold-accent">أجواء دار الضيافة</span></h2>
+          <h2 id="gallery-title" class="section-title">لمحات من <span class="gold-accent">أجواء وسفرة دار الضيافة</span></h2>
           <p class="section-subtitle">
-            اضغط على أي صورة لاستعراض تفاصيل المعمار الدافئ وتجارب المائدة بدقة عالية.
+            اضغط على أي صورة لاستعراض قاعات المطعم في مدينة نصر وتفاصيل تقديم الأطباق المصرية بدقة عالية.
           </p>
         </div>
 
@@ -1221,21 +1234,21 @@
             type="button"
             class="gallery-item gallery-item-wide reveal"
             data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85"
-            data-caption="القاعة الملكية الرئيسية — إضاءة ذهبية دافئة وتفاصيل معمارية مستوحاة من القصور العربية"
-            aria-label="عرض صورة القاعة الملكية الرئيسية بحجم كامل"
+            data-caption="القاعة الرئيسية بمدينة نصر — إضاءة دافئة وتفاصيل معمارية مصرية راقية على شارع عباس العقاد"
+            aria-label="عرض صورة القاعة الرئيسية بمدينة نصر بحجم كامل"
           >
             <img
               src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
-              alt="القاعة الملكية الرئيسية في مطعم دار الضيافة بإضاءتها الدافئة"
+              alt="القاعة الرئيسية في مطعم دار الضيافة بمدينة نصر بإضاءتها الذهبية الدافئة"
               width="900"
               height="600"
               loading="lazy"
-              data-title="القاعة الملكية الرئيسية"
+              data-title="القاعة الرئيسية بمدينة نصر"
               onerror="window.__darImgFallback(this)"
             >
             <span class="gallery-caption">
-              <strong>القاعة الملكية الرئيسية</strong>
-              <small>أناقة المعمار ودفء الإضاءة</small>
+              <strong>القاعة الرئيسية بمدينة نصر</strong>
+              <small>أناقة المعمار المصري ودفء الإضاءة</small>
             </span>
           </button>
 
@@ -1243,43 +1256,43 @@
             type="button"
             class="gallery-item reveal"
             data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=85"
-            data-caption="التراس الخارجي المطل — جلسات ساحرة في الهواء الطلق وقت الغروب للأمسيات الخاصة"
-            aria-label="عرض صورة التراس الخارجي المطل بحجم كامل"
+            data-caption="التراس المسائي الهادئ — جلسات راقية مثالية لعشاء العيلة وسهرات القاهرة"
+            aria-label="عرض صورة التراس المسائي بحجم كامل"
           >
             <img
               src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80"
-              alt="التراس الخارجي المطل في مطعم دار الضيافة وقت الغروب"
+              alt="جلسات التراس المسائي الراقية في مطعم دار الضيافة بالقاهرة"
               width="700"
               height="520"
               loading="lazy"
-              data-title="التراس الخارجي المطل"
+              data-title="التراس المسائي الهادئ"
               onerror="window.__darImgFallback(this)"
             >
             <span class="gallery-caption">
-              <strong>التراس الخارجي المطل</strong>
-              <small>إطلالة ساحرة عند الغروب</small>
+              <strong>التراس المسائي الهادئ</strong>
+              <small>أجواء ساحرة لأمسيات القاهرة</small>
             </span>
           </button>
 
           <button
             type="button"
             class="gallery-item reveal"
-            data-full="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=85"
-            data-caption="مائدة الضيافة العامرة — تناغم الألوان والنكهات في تقديم الأطباق والمقبلات"
-            aria-label="عرض صورة مائدة الضيافة العامرة بحجم كامل"
+            data-full="assets/dishes/royal-feast.svg"
+            data-caption="وليمة دار الضيافة المصرية الملكية — بط محمر وحمام محشي ومحاشي وملوخية وأرز معمر"
+            aria-label="عرض صورة وليمة دار الضيافة المصرية الملكية بحجم كامل"
           >
             <img
-              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80"
-              alt="مائدة عامرة بتشكيلة من أطباق ومقبلات دار الضيافة"
-              width="700"
-              height="520"
+              src="assets/dishes/royal-feast.svg"
+              alt="سفرة وليمة دار الضيافة المصرية الملكية المتكاملة"
+              width="880"
+              height="660"
               loading="lazy"
-              data-title="مائدة الضيافة العامرة"
+              data-title="وليمة السفرة المصرية"
               onerror="window.__darImgFallback(this)"
             >
             <span class="gallery-caption">
-              <strong>مائدة الضيافة العامرة</strong>
-              <small>فنون التقديم العربي المعاصر</small>
+              <strong>وليمة السفرة المصرية</strong>
+              <small>كرم الضيافة المصرية في أبهى صورة</small>
             </span>
           </button>
 
@@ -1287,21 +1300,21 @@
             type="button"
             class="gallery-item reveal"
             data-full="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1400&q=85"
-            data-caption="ركن الشواء الحي — تحضير المشويات الطازجة مباشرة على جمر السمر المتوهج"
-            aria-label="عرض صورة ركن الشواء الحي بحجم كامل"
+            data-caption="مشويات الحاتي على الفحم — كباب وكفتة بتتبيلة مصرية أصيلة تُشوى طازجة عند الطلب"
+            aria-label="عرض صورة ركن المشويات على الفحم بحجم كامل"
           >
             <img
               src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80"
-              alt="شواء الأسياخ الطازجة على الفحم في ركن الشواء الحي"
+              alt="شوي الكباب والكفتة المصرية الطازجة على الفحم المتوهج"
               width="700"
               height="520"
               loading="lazy"
-              data-title="ركن الشواء الحي"
+              data-title="ركن المشويات على الفحم"
               onerror="window.__darImgFallback(this)"
             >
             <span class="gallery-caption">
-              <strong>ركن الشواء الحي</strong>
-              <small>حرفية الشواء على جمر السمر</small>
+              <strong>ركن المشويات على الفحم</strong>
+              <small>كباب وكفتة حاتي على أصولها</small>
             </span>
           </button>
 
@@ -1309,43 +1322,43 @@
             type="button"
             class="gallery-item reveal"
             data-full="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1400&q=85"
-            data-caption="مجالس كبار الشخصيات والعائلات — خصوصية تامة وخدمة راقية للمناسبات الرسمية"
-            aria-label="عرض صورة مجالس كبار الشخصيات بحجم كامل"
+            data-caption="قاعات العائلات والمناسبات الخاصة — خصوصية كاملة للعزومات وأعياد الميلاد واجتماعات العمل"
+            aria-label="عرض صورة قاعات العائلات والمناسبات الخاصة بحجم كامل"
           >
             <img
               src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=700&q=80"
-              alt="قاعة الطعام الخاصة بمجالس كبار الشخصيات والعائلات"
+              alt="قاعة خاصة مجهزة للعائلات والمناسبات في مطعم دار الضيافة"
               width="700"
               height="520"
               loading="lazy"
-              data-title="مجالس كبار الشخصيات"
+              data-title="قاعات العائلات والمناسبات"
               onerror="window.__darImgFallback(this)"
             >
             <span class="gallery-caption">
-              <strong>مجالس كبار الشخصيات</strong>
-              <small>خصوصية تامة للمناسبات والعائلات</small>
+              <strong>قاعات العائلات والمناسبات</strong>
+              <small>خصوصية وخدمة ضيافة راقية</small>
             </span>
           </button>
 
           <button
             type="button"
             class="gallery-item gallery-item-wide reveal"
-            data-full="https://images.unsplash.com/photo-1598110750624-207050c4f28c?auto=format&fit=crop&w=1400&q=85"
-            data-caption="طقوس الحلوى الشرقية — بقلاوة ملكية محشوة بالفستق الحلبي الفاخر تُحضَّر يومياً في الدار"
-            aria-label="عرض صورة طقوس الحلوى الشرقية بحجم كامل"
+            data-full="assets/dishes/umm-ali.svg"
+            data-caption="ركن الحلويات المصرية الساخنة — طاجن أم علي بالقشطة الفلاحي والمكسرات المحمصة"
+            aria-label="عرض صورة طاجن أم علي والحلويات المصرية بحجم كامل"
           >
             <img
-              src="https://images.unsplash.com/photo-1598110750624-207050c4f28c?auto=format&fit=crop&w=900&q=80"
-              alt="صواني البقلاوة الملكية الذهبية بالفستق الحلبي"
-              width="900"
-              height="600"
+              src="assets/dishes/umm-ali.svg"
+              alt="طاجن أم علي مصري بالمكسرات والقشطة المحمرة"
+              width="880"
+              height="660"
               loading="lazy"
-              data-title="طقوس الحلوى الشرقية"
+              data-title="الحلويات المصرية الأصيلة"
               onerror="window.__darImgFallback(this)"
             >
             <span class="gallery-caption">
-              <strong>طقوس الحلوى الشرقية</strong>
-              <small>ختام ملكي بالفستق الحلبي والعسل</small>
+              <strong>الحلويات المصرية الأصيلة</strong>
+              <small>أم علي وكنافة بالمانجو من فرن الدار</small>
             </span>
           </button>
         </div>
@@ -1358,12 +1371,12 @@
         <div class="section-header text-center reveal">
           <div class="section-eyebrow eyebrow-center">
             <span class="ornament-line" aria-hidden="true"></span>
-            <span>شهادات نعتز بها</span>
+            <span>كلام ضيوفنا</span>
             <span class="ornament-line" aria-hidden="true"></span>
           </div>
-          <h2 id="testimonials-title" class="section-title">ماذا يقول <span class="gold-text-dark">ضيوف الدار</span></h2>
+          <h2 id="testimonials-title" class="section-title">تجارب <span class="gold-text-dark">ضيوف دار الضيافة</span></h2>
           <p class="section-subtitle section-subtitle-dark">
-            تقييم ٤.٩ من ٥ نجوم بناءً على أكثر من ١,٢٨٠ زيارة موثقة من ضيوفنا الكرام.
+            تقييم 4.9 من 5 نجوم من أكثر من 1,420 زيارة وعزومة عائلية في قلب مدينة نصر بالقاهرة.
           </p>
         </div>
 
@@ -1371,33 +1384,16 @@
           <article class="testimonial-card reveal">
             <div class="testimonial-top">
               <div class="stars" aria-label="تقييم 5 من 5 نجوم">★★★★★</div>
-              <span class="occasion-pill">ضيافة رسمية</span>
+              <span class="occasion-pill">عزومة عائلية</span>
             </div>
             <blockquote class="testimonial-quote">
-              «استضفنا وفداً من ضيوفنا في جناح كبار الشخصيات، وكانت التجربة استثنائية بكل المقاييس. من استقبال القهوة العربية والبخور، إلى صينية المندي الملكي والمشويات التي قُدّمت بحرارة مثالية وذوق رفيع يشرّف.»
+              «طلبنا وليمة دار الضيافة المصرية الملكية في عزومة العيلة يوم الجمعة، وبصراحة حاجة تشرف بجد! الحمام المحشي بالفريك مظبوط بالمللي، والبط المحمر مع طاجن الأرز المعمر والملوخية رجعونا لطعم أكل البيوت الأصيل بتقديم خمس نجوم.»
             </blockquote>
             <footer class="testimonial-author">
-              <div class="author-avatar" aria-hidden="true">ف</div>
+              <div class="author-avatar" aria-hidden="true">أ</div>
               <div>
-                <strong class="author-name">م. فيصل العتيبي</strong>
-                <span class="author-meta">زيارة موثقة • الرياض</span>
-              </div>
-            </footer>
-          </article>
-
-          <article class="testimonial-card reveal">
-            <div class="testimonial-top">
-              <div class="stars" aria-label="تقييم 5 من 5 نجوم">★★★★★</div>
-              <span class="occasion-pill">عشاء عائلي</span>
-            </div>
-            <blockquote class="testimonial-quote">
-              «من أجمل المطاعم العربية التي تجمع الفخامة بالدفء العائلي الحقيقي. حمص الدار والفتوش بدبس الرمان لا يُقاومان، والبقلاوة بالفستق الحلبي مع شاي العنبر كانت مسك الختام. طاقم الضيافة قمّة في الرقي والاهتمام.»
-            </blockquote>
-            <footer class="testimonial-author">
-              <div class="author-avatar" aria-hidden="true">ن</div>
-              <div>
-                <strong class="author-name">د. نورة القحطاني</strong>
-                <span class="author-meta">زيارة موثقة • التراس الخارجي</span>
+                <strong class="author-name">م. أحمد عبد الرحمن</strong>
+                <span class="author-meta">زيارة موثقة • مدينة نصر، القاهرة</span>
               </div>
             </footer>
           </article>
@@ -1408,13 +1404,30 @@
               <span class="occasion-pill">مناسبة خاصة</span>
             </div>
             <blockquote class="testimonial-quote">
-              «حجزت طاولة لذكرى زواجنا عبر الموقع، وفوجئنا بتنسيق الطاولة بالورد وتجهيز الطبق المميز الذي اخترناه مسبقاً في الموعد تماماً. التفاصيل المعمارية والإضاءة الخافتة تجعلك تشعر وكأنك في قصر عربي أصيل.»
+              «حجزنا قاعة العائلات الخاصة لعيد ميلاد والدتي، والاهتمام بالتفاصيل كان فوق التوقعات. طاجن العكاوي بالبصل المكرمل والمحاشي المشكلة تحفة، وفي الختام طاجن أم علي الساخن والكنافة بالمانجو خطفوا قلوبنا كلنا.»
             </blockquote>
             <footer class="testimonial-author">
-              <div class="author-avatar" aria-hidden="true">ط</div>
+              <div class="author-avatar" aria-hidden="true">م</div>
               <div>
-                <strong class="author-name">أ. طارق المنصور</strong>
-                <span class="author-meta">زيارة موثقة • القاعة الملكية</span>
+                <strong class="author-name">د. مريم الشافعي</strong>
+                <span class="author-meta">زيارة موثقة • مصر الجديدة، القاهرة</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-top">
+              <div class="stars" aria-label="تقييم 5 من 5 نجوم">★★★★★</div>
+              <span class="occasion-pill">عشاء عمل</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              «أفضل مطعم مصري فاخر في شارع عباس العقاد بدون مبالغة. خدمة صف السيارات Valet ريحتنا جدًا أول ما وصلنا، وفتة الموزة الضأن بالخل والثوم مع الكباب والكفتة على الفحم أبهروا ضيوفي الأجانب.»
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">ك</div>
+              <div>
+                <strong class="author-name">أ. كريم الكيلاني</strong>
+                <span class="author-meta">زيارة موثقة • القاهرة الجديدة</span>
               </div>
             </footer>
           </article>
@@ -1432,40 +1445,45 @@
             <span>الحجز المسبق</span>
           </div>
           <h2 id="reservation-title" class="section-title">
-            احجز مقعدك في <span class="gold-accent">أمسية عربية استثنائية</span>
+            احجز طاولتك في <span class="gold-accent">دار الضيافة بمدينة نصر</span>
           </h2>
           <p class="reservation-lead">
-            يسعدنا تجهيز طاولتكم أو مجلسكم الخاص وفق تفضيلاتكم قبل وصولكم. للحجوزات الجماعية التي تزيد عن ١٢ ضيفاً أو الولائم الخاصة، يسرّ فريق المراسم خدمتكم مباشرة.
+            يسعدنا تجهيز طاولتكم أو قاعتكم العائلية الخاصة قبل تشريفكم. للعزومات الكبيرة وحجوزات القاعات الخاصة، فريق الحجوزات في خدمتكم تليفونيًا أو عبر واتساب يوميًا.
           </p>
 
           <ul class="reservation-perks">
             <li>
               <span class="perk-check" aria-hidden="true">✦</span>
               <div>
-                <strong>تأكيد فوري للحجز</strong>
-                <p>يظهر رقم مرجع الحجز وتفاصيل طاولتكم فور إرسال النموذج.</p>
+                <strong>تأكيد فوري لبيانات الحجز</strong>
+                <p>يظهر رقم مرجع الحجز وتفاصيل موعدكم فور إتمام النموذج.</p>
               </div>
             </li>
             <li>
               <span class="perk-check" aria-hidden="true">✦</span>
               <div>
-                <strong>تنسيق المناسبات الخاصة</strong>
-                <p>إمكانية تجهيز باقات الورود أو كعكة الاحتفال أو طلب طبق مميز مسبقاً.</p>
+                <strong>تجهيز الولائم والمناسبات الخاصة</strong>
+                <p>إمكانية طلب وليمة دار الضيافة الملكية أو الطواجن مسبقًا لتكون جاهزة فور وصولكم.</p>
               </div>
             </li>
             <li>
               <span class="perk-check" aria-hidden="true">✦</span>
               <div>
-                <strong>خدمة صف السيارات المجانية (Valet)</strong>
-                <p>متوفرة لجميع ضيوف دار الضيافة أمام البوابة الرئيسية طوال ساعات العمل.</p>
+                <strong>خدمة صف السيارات (Valet)</strong>
+                <p>متاحة أمام المطعم بشارع عباس العقاد طوال ساعات العمل لراحتكم الكاملة.</p>
               </div>
             </li>
           </ul>
 
           <div class="direct-booking-card">
-            <span class="direct-label">مكتب الحجوزات وكبار الشخصيات:</span>
-            <a href="tel:+966114829900" class="direct-phone ltr-text" dir="ltr">+966 11 482 9900</a>
-            <span class="direct-note">نستقبل اتصالاتكم يومياً من ١٢:٠٠ ظهراً حتى منتصف الليل</span>
+            <span class="direct-label">مكتب الحجوزات والقاعات الخاصة (يوميًا 11 صباحًا – 11 مساءً):</span>
+            <div class="direct-actions-row">
+              <a href="tel:+201559629556" class="direct-phone ltr-text" dir="ltr">01559629556</a>
+              <a href="https://wa.me/201559629556" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm">
+                <span>واتساب مباشر</span>
+              </a>
+            </div>
+            <span class="direct-note">شارع عباس العقاد، مدينة نصر، القاهرة، مصر</span>
           </div>
         </div>
 
@@ -1484,7 +1502,7 @@
                   type="text"
                   id="guest-name"
                   name="guestName"
-                  placeholder="مثال: عبدالله بن محمد"
+                  placeholder="مثال: أحمد محمود الشافعي"
                   autocomplete="name"
                   required
                   aria-required="true"
@@ -1494,14 +1512,14 @@
               </div>
 
               <div class="form-group">
-                <label for="guest-phone">رقم الجوال <span class="req-star" aria-hidden="true">*</span></label>
+                <label for="guest-phone">رقم الموبايل <span class="req-star" aria-hidden="true">*</span></label>
                 <input
                   type="tel"
                   id="guest-phone"
                   name="guestPhone"
                   dir="ltr"
                   class="input-ltr"
-                  placeholder="05XXXXXXXX / +9665XXXXXXXX"
+                  placeholder="01559629556 / +201559629556"
                   autocomplete="tel"
                   required
                   aria-required="true"
@@ -1537,12 +1555,12 @@
                   aria-describedby="err-guest-count"
                 >
                   <option value="">اختر عدد الضيوف</option>
-                  <option value="شخص واحد">شخص واحد</option>
-                  <option value="شخصان" selected>شخصان</option>
-                  <option value="٣ – ٤ أشخاص">٣ – ٤ أشخاص</option>
-                  <option value="٥ – ٦ أشخاص">٥ – ٦ أشخاص</option>
-                  <option value="٧ – ١٠ أشخاص">٧ – ١٠ أشخاص</option>
-                  <option value="مجلس خاص (+١٠ أشخاص)">مجلس خاص (+١٠ أشخاص)</option>
+                  <option value="ضيف واحد">ضيف واحد</option>
+                  <option value="ضيفان" selected>ضيفان</option>
+                  <option value="3 – 4 ضيوف">3 – 4 ضيوف</option>
+                  <option value="5 – 6 ضيوف">5 – 6 ضيوف</option>
+                  <option value="7 – 10 ضيوف">7 – 10 ضيوف</option>
+                  <option value="قاعة عائلات ومناسبات (+10 ضيوف)">قاعة عائلات ومناسبات (+10 ضيوف)</option>
                 </select>
                 <span class="field-error" id="err-guest-count" role="alert"></span>
               </div>
@@ -1572,13 +1590,13 @@
                   aria-describedby="err-booking-time"
                 >
                   <option value="">اختر الوقت المناسب</option>
-                  <option value="٠١:٣٠ ظهراً">٠١:٣٠ ظهراً (غداء)</option>
-                  <option value="٠٣:٠٠ عصراً">٠٣:٠٠ عصراً (غداء)</option>
-                  <option value="٠٥:٣٠ مساءً">٠٥:٣٠ مساءً (جلسة الغروب)</option>
-                  <option value="٠٧:٣٠ مساءً">٠٧:٣٠ مساءً (عشاء مبكر)</option>
-                  <option value="٠٩:٠٠ مساءً" selected>٠٩:٠٠ مساءً (عشاء ملكي)</option>
-                  <option value="١٠:٣٠ مساءً">١٠:٣٠ مساءً (سهرة المساء)</option>
-                  <option value="١١:٣٠ مساءً">١١:٣٠ مساءً (عشاء متأخر)</option>
+                  <option value="12:30 ظهرًا">12:30 ظهرًا (غداء مبكر)</option>
+                  <option value="02:30 عصرًا">02:30 عصرًا (غداء العيلة)</option>
+                  <option value="05:00 مساءً">05:00 مساءً (غداء متأخر)</option>
+                  <option value="07:30 مساءً">07:30 مساءً (عشاء مبكر)</option>
+                  <option value="09:00 مساءً" selected>09:00 مساءً (عشاء فاخر)</option>
+                  <option value="10:30 مساءً">10:30 مساءً (سهرة المساء)</option>
+                  <option value="11:30 مساءً">11:30 مساءً (عشاء متأخر)</option>
                 </select>
                 <span class="field-error" id="err-booking-time" role="alert"></span>
               </div>
@@ -1587,10 +1605,10 @@
             <div class="form-group">
               <label for="seating-area">منطقة الجلوس المفضلة</label>
               <select id="seating-area" name="seatingArea">
-                <option value="القاعة الملكية الرئيسية">القاعة الملكية الرئيسية</option>
-                <option value="التراس الخارجي المطل">التراس الخارجي المطل</option>
-                <option value="مجلس العائلات الخاص">مجلس العائلات الخاص</option>
-                <option value="جناح كبار الشخصيات (VIP)">جناح كبار الشخصيات (VIP)</option>
+                <option value="القاعة الرئيسية الفاخرة">القاعة الرئيسية الفاخرة</option>
+                <option value="التراس المسائي الهادئ">التراس المسائي الهادئ</option>
+                <option value="قاعة العائلات الخاصة">قاعة العائلات الخاصة</option>
+                <option value="قاعة المناسبات وكبار الزوار (VIP)">قاعة المناسبات وكبار الزوار (VIP)</option>
               </select>
             </div>
 
@@ -1600,7 +1618,7 @@
                 id="special-requests"
                 name="specialRequests"
                 rows="3"
-                placeholder="مثال: تجهيز طاولة لمناسبة خاصة، كرسي أطفال، حساسية غذائية، أو طلب طبق مميز..."
+                placeholder="مثال: تجهيز طاولة لعزومة عائلية أو عيد ميلاد، كرسي أطفال، أو طلب وليمة دار الضيافة مسبقًا..."
               ></textarea>
             </div>
 
@@ -1609,7 +1627,7 @@
             </button>
           </form>
 
-          <!-- Booking Confirmation State (Hidden until valid submission) -->
+          <!-- Booking Confirmation State -->
           <div
             id="booking-success"
             class="booking-success"
@@ -1625,9 +1643,9 @@
               </svg>
             </div>
             <span class="success-badge">تم تأكيد حجزكم بنجاح</span>
-            <h3 class="success-title">أهلاً بكم في دار الضيافة، <span id="confirm-name"></span></h3>
+            <h3 class="success-title">تنورونا في دار الضيافة، <span id="confirm-name"></span></h3>
             <p class="success-text">
-              تم تسجيل حجزكم وإشعار فريق الاستقبال لتجهيز طاولتكم بأبهى صورة. نتطلع للتشرف باستضافتكم.
+              تم تسجيل حجزكم وإبلاغ فريق الاستقبال في فرع عباس العقاد بمدينة نصر لتجهيز طاولتكم على أكمل وجه.
             </p>
 
             <div class="receipt-box">
@@ -1667,12 +1685,12 @@
         <div class="section-header text-center reveal">
           <div class="section-eyebrow eyebrow-center">
             <span class="ornament-line" aria-hidden="true"></span>
-            <span>تشرفنا زيارتكم</span>
+            <span>تنورونا في مدينة نصر</span>
             <span class="ornament-line" aria-hidden="true"></span>
           </div>
           <h2 id="contact-title" class="section-title">التواصل <span class="gold-text-dark">وساعات العمل</span></h2>
           <p class="section-subtitle section-subtitle-dark">
-            أبواب دار الضيافة مشرعة لاستقبالكم يومياً للغداء، وجلسات الغروب، والعشاء الملكي.
+            أبواب دار الضيافة مفتوحة لاستقبالكم يوميًا في شارع عباس العقاد بمدينة نصر للغداء والعزومات والعشاء الفاخر.
           </p>
         </div>
 
@@ -1680,40 +1698,40 @@
           <!-- Working Hours Card -->
           <div class="contact-panel hours-panel reveal">
             <div class="panel-header">
-              <h3 class="panel-title">ساعات استقبال الضيوف</h3>
+              <h3 class="panel-title">مواعيد العمل والحجوزات</h3>
               <span class="live-status" id="live-open-status">
                 <span class="status-dot" aria-hidden="true"></span>
-                <span class="status-label">نستقبلكم يومياً</span>
+                <span class="status-label">نستقبلكم يوميًا</span>
               </span>
             </div>
 
             <ul class="hours-list">
               <li>
                 <span class="day-name">السبت – الأربعاء</span>
-                <span class="day-hours">٠١:٠٠ ظهراً – ١٢:٠٠ منتصف الليل</span>
+                <span class="day-hours">12:00 ظهرًا – 12:00 منتصف الليل</span>
               </li>
               <li>
-                <span class="day-name">الخميس</span>
-                <span class="day-hours">٠١:٠٠ ظهراً – ٠١:٣٠ بعد منتصف الليل</span>
+                <span class="day-name">الخميس والجمعة</span>
+                <span class="day-hours">12:00 ظهرًا – 1:00 صباحًا</span>
               </li>
               <li>
-                <span class="day-name">الجمعة</span>
-                <span class="day-hours">٠١:٠٠ بعد الصلاة – ٠١:٣٠ بعد منتصف الليل</span>
+                <span class="day-name">مكتب الحجوزات</span>
+                <span class="day-hours">يوميًا 11:00 صباحًا – 11:00 مساءً</span>
               </li>
               <li class="hours-highlight">
-                <span class="day-name">طقوس القهوة والحلوى</span>
-                <span class="day-hours">متواصلة طوال ساعات العمل</span>
+                <span class="day-name">خدمة صف السيارات (Valet)</span>
+                <span class="day-hours">متاحة أمام المطعم طوال ساعات العمل</span>
               </li>
             </ul>
 
             <div class="hours-note">
-              <strong>ملاحظة:</strong> آخر موعد لاستلام طلبات المطبخ الرئيسي قبل موعد الإغلاق بـ ٤٥ دقيقة.
+              <strong>ملاحظة:</strong> يُفضل الحجز المسبق لعزومات نهاية الأسبوع وقاعات العائلات الخاصة.
             </div>
           </div>
 
           <!-- Contact Details Card -->
           <div class="contact-panel details-panel reveal">
-            <h3 class="panel-title">معلومات التواصل والعنوان</h3>
+            <h3 class="panel-title">بيانات التواصل والعنوان</h3>
 
             <ul class="contact-items">
               <li>
@@ -1725,7 +1743,7 @@
                 </span>
                 <div>
                   <strong>العنوان</strong>
-                  <p>بوليفارد الحي الدبلوماسي، شارع الكندي، مبنى الأركان التراثي، الرياض، المملكة العربية السعودية</p>
+                  <p>شارع عباس العقاد، مدينة نصر، القاهرة، مصر</p>
                 </div>
               </li>
 
@@ -1737,10 +1755,12 @@
                 </span>
                 <div>
                   <strong>الهاتف والواتساب</strong>
-                  <p>
-                    <a href="tel:+966114829900" dir="ltr" class="ltr-text contact-link">+966 11 482 9900</a>
+                  <p class="contact-phone-links">
+                    <a href="tel:+201559629556" dir="ltr" class="ltr-text contact-link">01559629556</a>
                     <span class="sep-dot" aria-hidden="true">•</span>
-                    <a href="tel:+966504829900" dir="ltr" class="ltr-text contact-link">+966 50 482 9900</a>
+                    <a href="https://wa.me/201559629556" target="_blank" rel="noopener noreferrer" class="contact-link contact-whatsapp-link">
+                      واتساب (<span dir="ltr" class="ltr-text">01559629556</span>)
+                    </a>
                   </p>
                 </div>
               </li>
@@ -1754,52 +1774,51 @@
                 </span>
                 <div>
                   <strong>البريد الإلكتروني</strong>
-                  <p><a href="mailto:reservations@daraldiyafa.sa" dir="ltr" class="ltr-text contact-link">reservations@daraldiyafa.sa</a></p>
+                  <p><a href="mailto:reservations@daraldiyafa-eg.com" dir="ltr" class="ltr-text contact-link">reservations@daraldiyafa-eg.com</a></p>
                 </div>
               </li>
             </ul>
           </div>
 
-          <!-- Architectural Map Card (Zero external iframe blocking / Zero console errors) -->
+          <!-- Architectural Map Card -->
           <div class="contact-panel map-panel reveal">
-            <div class="architectural-map" role="img" aria-label="خريطة توضيحية لموقع مطعم دار الضيافة في الحي الدبلوماسي بالرياض">
+            <div class="architectural-map" role="img" aria-label="خريطة توضيحية لموقع مطعم دار الضيافة في شارع عباس العقاد بمدينة نصر، القاهرة">
               <svg viewBox="0 0 420 260" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
                 <defs>
                   <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#1E1610"/>
+                    <stop offset="0%" stop-color="#192922"/>
                     <stop offset="100%" stop-color="#130E0A"/>
                   </linearGradient>
                 </defs>
                 <rect width="420" height="260" fill="url(#mapBg)"/>
-                <!-- Stylized urban avenues -->
-                <g stroke="#C89B53" stroke-opacity="0.2" fill="none">
-                  <path d="M 0 68 Q 160 72 420 48" stroke-width="10"/>
-                  <path d="M 0 185 Q 210 165 420 198" stroke-width="14"/>
-                  <path d="M 115 0 L 145 260" stroke-width="8"/>
-                  <path d="M 295 0 L 265 260" stroke-width="11"/>
-                  <circle cx="210" cy="128" r="64" stroke-dasharray="4 4" stroke-opacity="0.35"/>
-                  <circle cx="210" cy="128" r="36" stroke-opacity="0.45"/>
+                <!-- Stylized Nasr City grid avenues -->
+                <g stroke="#C89B53" stroke-opacity="0.22" fill="none">
+                  <path d="M 0 72 L 420 62" stroke-width="10"/>
+                  <path d="M 0 186 L 420 194" stroke-width="13"/>
+                  <path d="M 125 0 L 140 260" stroke-width="9"/>
+                  <path d="M 290 0 L 272 260" stroke-width="12"/>
+                  <circle cx="210" cy="126" r="64" stroke-dasharray="4 4" stroke-opacity="0.38"/>
+                  <circle cx="210" cy="126" r="36" stroke-opacity="0.48"/>
                 </g>
-                <!-- Blocks -->
                 <g fill="#C89B53" fill-opacity="0.06" stroke="#C89B53" stroke-opacity="0.16">
-                  <rect x="24" y="92" width="76" height="62" rx="6"/>
-                  <rect x="310" y="76" width="84" height="82" rx="6"/>
-                  <rect x="162" y="20" width="96" height="36" rx="6"/>
+                  <rect x="24" y="92" width="84" height="64" rx="6"/>
+                  <rect x="306" y="78" width="88" height="84" rx="6"/>
+                  <rect x="158" y="18" width="104" height="36" rx="6"/>
                 </g>
                 <!-- Location Pin -->
-                <g transform="translate(210 124)">
+                <g transform="translate(210 122)">
                   <circle r="22" fill="#C89B53" fill-opacity="0.22"/>
                   <path d="M 0 -28 C -13 -28 -22 -18 -22 -7 C -22 9 0 26 0 26 C 0 26 22 9 22 -7 C 22 -18 13 -28 0 -28 Z" fill="#C89B53"/>
                   <circle cy="-8" r="7" fill="#16100C"/>
                 </g>
-                <text x="210" y="176" text-anchor="middle" fill="#F4E5C2" font-family="Tajawal, sans-serif" font-size="14" font-weight="700">دار الضيافة • الحي الدبلوماسي</text>
-                <text x="210" y="196" text-anchor="middle" fill="#B6A38C" font-family="Tajawal, sans-serif" font-size="11">شارع الكندي • خدمة صف السيارات متاحة</text>
+                <text x="210" y="174" text-anchor="middle" fill="#F4E5C2" font-family="Tajawal, sans-serif" font-size="14" font-weight="700">دار الضيافة • مدينة نصر، القاهرة</text>
+                <text x="210" y="195" text-anchor="middle" fill="#B6A38C" font-family="Tajawal, sans-serif" font-size="11">شارع عباس العقاد • خدمة صف السيارات (Valet)</text>
               </svg>
             </div>
             <div class="map-actions">
               <div class="map-meta">
-                <strong>الموقع الجغرافي</strong>
-                <span>مواقف خاصة ومصاعد مهيأة بالكامل لذوي الإعاقة وكبار السن</span>
+                <strong>شارع عباس العقاد، مدينة نصر</strong>
+                <span>خدمة Valet ومصاعد ومداخل مهيأة بالكامل للعائلات وكبار السن</span>
               </div>
               <a
                 href="#reservation"
@@ -1834,28 +1853,28 @@
             </span>
             <span class="brand-text">
               <span class="brand-name">دار الضيافة</span>
-              <span class="brand-tagline">أصالة المذاق العربي الفاخر</span>
+              <span class="brand-tagline">مطعم مصري فاخر • القاهرة</span>
             </span>
           </a>
           <p class="footer-about">
-            وجهة الضيافة العربية الراقية في قلب الرياض؛ نجمع لكم كرم المائدة الأصيلة، وحرفية الطهي على حطب السمر، وهدوء المجالس الملكية في تجربة تليق بضيوفكم.
+            عنوان الضيافة المصرية الفاخرة في شارع عباس العقاد بمدينة نصر، القاهرة؛ أكلات مصرية تقليدية أصيلة بتقديم ملكي وقاعات خاصة للعائلات والمناسبات.
           </p>
-          <div class="social-links" aria-label="حسابات التواصل الاجتماعي">
+          <div class="social-links" aria-label="روابط التواصل المباشر">
+            <a href="https://wa.me/201559629556" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="واتساب دار الضيافة 01559629556">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </a>
+            <a href="tel:+201559629556" class="social-btn" aria-label="اتصال هاتفي بدار الضيافة 01559629556">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </a>
             <a href="#contact" class="social-btn" aria-label="إنستغرام دار الضيافة">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
                 <rect x="2" y="2" width="20" height="20" rx="5"/>
                 <circle cx="12" cy="12" r="4"/>
                 <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
-              </svg>
-            </a>
-            <a href="#contact" class="social-btn" aria-label="منصة إكس دار الضيافة">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M4 4l16 16M20 4L4 20"/>
-              </svg>
-            </a>
-            <a href="#contact" class="social-btn" aria-label="سناب شات دار الضيافة">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 3c-3.2 0-5 2.2-5 5.3 0 1.4.3 2.5-.6 3.5-.7.8-1.9 1.1-2.4 1.4.6.9 1.9 1.3 2.6 2 .5.5.4 1.6 1.6 1.8 1.2.2 2.1-.6 3.8-.6s2.6.8 3.8.6c1.2-.2 1.1-1.3 1.6-1.8.7-.7 2-.9 2.6-2-.5-.3-1.7-.6-2.4-1.4-.9-1-.6-2.1-.6-3.5C17 5.2 15.2 3 12 3z"/>
               </svg>
             </a>
           </div>
@@ -1867,30 +1886,30 @@
           <ul class="footer-links">
             <li><a href="#hero">الرئيسية</a></li>
             <li><a href="#about">حكاية دار الضيافة</a></li>
-            <li><a href="#menu">قائمة الطعام الكاملة</a></li>
+            <li><a href="#menu">المنيو المصري الكامل</a></li>
             <li><a href="#featured">الأطباق الملكية المميزة</a></li>
-            <li><a href="#gallery">معرض الصور والأجواء</a></li>
-            <li><a href="#testimonials">آراء وتقييمات الضيوف</a></li>
+            <li><a href="#gallery">معرض الصور والقاعات</a></li>
+            <li><a href="#testimonials">آراء ضيوفنا</a></li>
           </ul>
         </div>
 
         <!-- Column 3: Services & Dining Experiences -->
         <div class="footer-col">
-          <h3 class="footer-heading">تجارب الضيافة</h3>
+          <h3 class="footer-heading">خدماتنا وقاعاتنا</h3>
           <ul class="footer-links">
-            <li><a href="#reservation">حجز القاعة الملكية</a></li>
-            <li><a href="#reservation">مجالس العائلات الخاصة</a></li>
-            <li><a href="#reservation">أجنحة كبار الشخصيات VIP</a></li>
-            <li><a href="#reservation">تنسيق ولائم المناسبات</a></li>
-            <li><a href="#contact">مواعيد العمل والموقع</a></li>
+            <li><a href="#reservation">حجز الصالة الرئيسية</a></li>
+            <li><a href="#reservation">قاعات خاصة للعائلات</a></li>
+            <li><a href="#reservation">ولائم العزومات والمناسبات</a></li>
+            <li><a href="#contact">خدمة صف السيارات (Valet)</a></li>
+            <li><a href="tel:+201559629556">الحجوزات: <span dir="ltr" class="ltr-text">01559629556</span></a></li>
           </ul>
         </div>
 
         <!-- Column 4: Newsletter -->
         <div class="footer-col footer-newsletter-col">
-          <h3 class="footer-heading">رسائل الدار الخاصة</h3>
+          <h3 class="footer-heading">أخبار وعروض الدار</h3>
           <p class="footer-newsletter-desc">
-            اشترك لتصلك دعوات الأمسيات الموسمية وقوائم الشيف الحصرية في شهر رمضان والأعياد.
+            اشترك لتصلك قوائم المواسم وعزومات رمضان والأعياد الخاصة من مطبخ دار الضيافة بالقاهرة.
           </p>
           <form class="newsletter-form" id="newsletter-form" novalidate>
             <label for="newsletter-email" class="sr-only">البريد الإلكتروني للاشتراك في النشرة</label>
@@ -1913,12 +1932,12 @@
 
       <div class="footer-bottom">
         <p class="copyright">
-          © <span id="current-year">٢٠٢٦</span> مطعم <strong>دار الضيافة</strong>. جميع الحقوق محفوظة.
+          © <span id="current-year">2026</span> مطعم <strong>دار الضيافة</strong> — شارع عباس العقاد، مدينة نصر، القاهرة. جميع الحقوق محفوظة.
         </p>
         <div class="footer-badges">
-          <span>حلال ١٠٠٪</span>
+          <span>مطبخ مصري أصيل 100%</span>
           <span aria-hidden="true">•</span>
-          <span>ضيافة عربية أصيلة</span>
+          <a href="https://wa.me/201559629556" target="_blank" rel="noopener noreferrer" class="back-top-inline">واتساب: <span dir="ltr" class="ltr-text">01559629556</span></a>
           <span aria-hidden="true">•</span>
           <a href="#hero" class="back-top-inline">العودة للأعلى ↑</a>
         </div>
@@ -1926,18 +1945,34 @@
     </div>
   </footer>
 
-  <!-- Floating Back-to-Top Button -->
-  <button
-    type="button"
-    class="back-to-top"
-    id="back-to-top"
-    aria-label="العودة إلى أعلى الصفحة"
-    hidden
-  >
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="18 15 12 9 6 15"/>
-    </svg>
-  </button>
+  <!-- Left-Side Floating Dock (WhatsApp + Back-to-Top) — Positioned opposite @n8n/chat on bottom-right so buttons NEVER overlap -->
+  <div class="floating-dock-left" aria-label="أزرار الوصول السريع">
+    <button
+      type="button"
+      class="back-to-top"
+      id="back-to-top"
+      aria-label="العودة إلى أعلى الصفحة"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"/>
+      </svg>
+    </button>
+
+    <a
+      href="https://wa.me/201559629556"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-float"
+      id="whatsapp-float"
+      aria-label="تواصل معنا عبر واتساب على 01559629556"
+      title="تواصل عبر واتساب: 01559629556"
+    >
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+    </a>
+  </div>
 
   <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
   <div
@@ -1990,5 +2025,39 @@
   </div>
 
   <script src="js/main.js" defer></script>
+
+  <!-- ==================== @n8n/chat PRODUCTION WIDGET ==================== -->
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    createChat({
+      webhookUrl: 'https://m7laith.app.n8n.cloud/webhook/9b4c09ca-7050-4f7b-a42d-bed0f086054c/chat',
+      mode: 'window',
+      showWelcomeScreen: false,
+      loadPreviousSession: false,
+      defaultLanguage: 'ar',
+      initialMessages: [
+        'أهلًا بيك في دار الضيافة 👋 أنا مضيفك، أقدر أساعدك في المنيو أو حجز طاولة. تحب تبدأ بإيه؟'
+      ],
+      i18n: {
+        ar: {
+          title: 'مضيف دار الضيافة',
+          subtitle: 'مطعم مصري فاخر — مدينة نصر',
+          footer: '',
+          getStarted: 'ابدأ المحادثة',
+          inputPlaceholder: 'اكتب رسالتك هنا...',
+          closeButtonTooltip: 'إغلاق'
+        },
+        en: {
+          title: 'مضيف دار الضيافة',
+          subtitle: 'مطعم مصري فاخر — مدينة نصر',
+          footer: '',
+          getStarted: 'ابدأ المحادثة',
+          inputPlaceholder: 'اكتب رسالتك هنا...',
+          closeButtonTooltip: 'إغلاق'
+        }
+      }
+    });
+  </script>
 </body>
 </html>

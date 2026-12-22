@@ -1,6 +1,6 @@
 /**
  * دار الضيافة (Dar Al-Diyafa) — Main Application Script
- * Clean Vanilla JavaScript • RTL Accessible • Zero External Libraries
+ * Luxury Egyptian Fine Dining • Cairo, Nasr City • RTL Accessible Vanilla JS
  */
 (function () {
   'use strict';
@@ -240,7 +240,6 @@
 
       tab.addEventListener('keydown', function (e) {
         let nextIndex = null;
-        // RTL: ArrowLeft advances forward, ArrowRight goes backward
         if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') {
           nextIndex = (index + 1) % tabs.length;
         } else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') {
@@ -276,7 +275,7 @@
         }
 
         if (specialRequests && dishName) {
-          const note = 'طلب تحضير الطبق المميز: «' + dishName + '»';
+          const note = 'طلب تجهيز الطبق المميز: «' + dishName + '»';
           if (!specialRequests.value.includes(dishName)) {
             specialRequests.value = specialRequests.value.trim()
               ? specialRequests.value.trim() + '\n' + note
@@ -439,7 +438,7 @@
         return false;
       }
       if (val.length < 3) {
-        setFieldError(fields.name, 'err-guest-name', 'يرجى إدخال اسم لا يقل عن ٣ أحرف.');
+        setFieldError(fields.name, 'err-guest-name', 'يرجى إدخال اسم لا يقل عن 3 أحرف.');
         return false;
       }
       setFieldError(fields.name, 'err-guest-name', '');
@@ -449,12 +448,12 @@
     function validatePhone() {
       const raw = toWesternDigits(fields.phone.value).trim();
       if (!raw) {
-        setFieldError(fields.phone, 'err-guest-phone', 'يرجى إدخال رقم الجوال للتأكيد.');
+        setFieldError(fields.phone, 'err-guest-phone', 'يرجى إدخال رقم الموبايل لتأكيد الحجز.');
         return false;
       }
       const cleaned = raw.replace(/[\s\-().]/g, '');
       if (!/^\+?\d{8,15}$/.test(cleaned)) {
-        setFieldError(fields.phone, 'err-guest-phone', 'يرجى إدخال رقم جوال صحيح (مثال: 0512345678).');
+        setFieldError(fields.phone, 'err-guest-phone', 'يرجى إدخال رقم موبايل صحيح (مثال: 01559629556).');
         return false;
       }
       setFieldError(fields.phone, 'err-guest-phone', '');
@@ -465,10 +464,10 @@
       const val = toWesternDigits(fields.email.value).trim();
       if (!val) {
         setFieldError(fields.email, 'err-guest-email', '');
-        return true; // Optional field
+        return true;
       }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) {
-        setFieldError(fields.email, 'err-guest-email', 'يرجى إدخال بريد إلكتروني صحيح أو ترك الحقل فارغاً.');
+        setFieldError(fields.email, 'err-guest-email', 'يرجى إدخال بريد إلكتروني صحيح أو ترك الحقل فارغًا.');
         return false;
       }
       setFieldError(fields.email, 'err-guest-email', '');
@@ -492,7 +491,7 @@
         return false;
       }
       if (val < minISO) {
-        setFieldError(fields.date, 'err-booking-date', 'لا يمكن اختيار تاريخ في الماضي، يرجى اختيار اليوم أو تاريخ قادم.');
+        setFieldError(fields.date, 'err-booking-date', 'لا يمكن اختيار تاريخ سابق، يرجى اختيار اليوم أو تاريخ قادم.');
         return false;
       }
       setFieldError(fields.date, 'err-booking-date', '');
@@ -536,7 +535,7 @@
       try {
         const parts = isoString.split('-').map(Number);
         const dt = new Date(parts[0], parts[1] - 1, parts[2]);
-        return new Intl.DateTimeFormat('ar-SA', {
+        return new Intl.DateTimeFormat('ar-EG', {
           weekday: 'long',
           year: 'numeric',
           month: 'long',
@@ -563,7 +562,6 @@
         return;
       }
 
-      // Build Confirmation Receipt
       const refNum = 'DD-' + Math.floor(1000 + Math.random() * 9000);
       const formattedDate = formatArabicDate(fields.date.value);
 
@@ -571,7 +569,7 @@
       document.getElementById('confirm-ref').textContent = refNum;
       document.getElementById('confirm-datetime').textContent = formattedDate + ' • ' + fields.time.value;
       document.getElementById('confirm-guests').textContent = fields.count.value;
-      document.getElementById('confirm-area').textContent = fields.area ? fields.area.value : 'القاعة الملكية الرئيسية';
+      document.getElementById('confirm-area').textContent = fields.area ? fields.area.value : 'القاعة الرئيسية الفاخرة';
 
       const notesRow = document.getElementById('confirm-notes-row');
       const notesVal = fields.notes ? fields.notes.value.trim() : '';
@@ -613,28 +611,28 @@
     }
   }
 
-  /* ==================== 8. LIVE RESTAURANT OPEN/CLOSED STATUS ==================== */
+  /* ==================== 8. LIVE RESTAURANT OPEN/CLOSED STATUS (CAIRO HOURS) ==================== */
   function initLiveOpenStatus() {
     const badge = document.getElementById('live-open-status');
     if (!badge) return;
     const label = badge.querySelector('.status-label');
     if (!label) return;
 
+    // Daily 12:00 PM – 12:00 AM; Thursday & Friday extend until 1:00 AM (Fri & Sat 00:00–01:00)
     const now = new Date();
     const day = now.getDay(); // 0=Sun .. 4=Thu, 5=Fri, 6=Sat
     const minutesNow = now.getHours() * 60 + now.getMinutes();
 
-    // Thu (4) & Fri (5) extend until 01:30 next morning (Fri=5 & Sat=6 early AM)
-    const lateNightCarryOver = (day === 5 || day === 6) && minutesNow < 90;
-    const regularAfternoonOpen = minutesNow >= 13 * 60; // 13:00 onwards until midnight
+    const lateNightCarryOver = (day === 5 || day === 6) && minutesNow < 60;
+    const regularOpen = minutesNow >= 12 * 60;
 
-    const isOpen = regularAfternoonOpen || lateNightCarryOver;
+    const isOpen = regularOpen || lateNightCarryOver;
     if (isOpen) {
       badge.classList.remove('is-closed');
       label.textContent = 'مفتوح الآن لاستقبالكم';
     } else {
       badge.classList.add('is-closed');
-      label.textContent = 'مغلق حالياً • نفتتح ١:٠٠ ظهراً';
+      label.textContent = 'مغلق حاليًا • نفتح 12:00 ظهرًا';
     }
   }
 
@@ -666,7 +664,7 @@
         return;
       }
 
-      feedback.textContent = 'شكراً لانضمامكم! ستصلكم دعوات دار الضيافة الخاصة قريباً.';
+      feedback.textContent = 'شكرًا لانضمامكم! ستصلكم عروض ومواسم دار الضيافة قريبًا.';
       feedback.classList.add('is-success');
       form.reset();
     });
@@ -724,7 +722,7 @@
   function initDynamicYear() {
     const yearEl = document.getElementById('current-year');
     if (yearEl) {
-      yearEl.textContent = toArabicDigits(new Date().getFullYear());
+      yearEl.textContent = String(new Date().getFullYear());
     }
   }
 
