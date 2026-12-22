@@ -69,7 +69,7 @@
     };
   </script>
 
-  <link rel="stylesheet" href="css/styles.css?v=20261222f">
+  <link rel="stylesheet" href="css/styles.css?v=20261222g">
 
   <!-- Structured Data (JSON-LD) for Egyptian Fine Dining Restaurant SEO -->
   <script type="application/ld+json">
@@ -2002,7 +2002,7 @@
           <img
             id="lightbox-img"
             src="assets/fallback-dish.svg"
-            alt=""
+            alt="صورة مكبرة من معرض دار الضيافة"
             data-title="معرض دار الضيافة"
             onerror="window.__darImgFallback(this)"
           >
@@ -2021,7 +2021,18 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=20261222f" defer></script>
+  <script src="js/main.js?v=20261222g" defer></script>
+
+  <!-- Clickable Arabic Chat Label Pill (paired with @n8n/chat bottom-right toggle) -->
+  <button
+    type="button"
+    class="chat-host-pill"
+    id="chat-host-pill"
+    aria-label="كلّم مضيفنا — فتح نافذة المحادثة"
+    hidden
+  >
+    كلّم مضيفنا
+  </button>
 
   <!-- ==================== @n8n/chat PRODUCTION WIDGET ==================== -->
   <script type="module">
@@ -2056,6 +2067,30 @@
 
     // Load the widget from jsDelivr, falling back to unpkg if the CDN hiccups,
     // so the chat button always appears (pinned version for stability).
+    function bindDarChatEnhancements() {
+      const pill = document.getElementById('chat-host-pill');
+      const toggle = document.querySelector('.chat-window-toggle');
+      if (!toggle) return;
+
+      toggle.setAttribute('role', 'button');
+      toggle.setAttribute('tabindex', '0');
+      toggle.setAttribute('aria-label', 'تبديل نافذة المحادثة مع مضيف دار الضيافة');
+      toggle.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggle.click();
+        }
+      });
+
+      if (pill) {
+        pill.hidden = false;
+        pill.addEventListener('click', function () {
+          const liveToggle = document.querySelector('.chat-window-toggle');
+          if (liveToggle) liveToggle.click();
+        });
+      }
+    }
+
     async function loadDarChat() {
       const sources = [
         'https://cdn.jsdelivr.net/npm/@n8n/chat@2.6.4/dist/chat.bundle.es.js',
@@ -2065,6 +2100,7 @@
         try {
           const mod = await import(src);
           mod.createChat(chatConfig);
+          requestAnimationFrame(bindDarChatEnhancements);
           return;
         } catch (err) {
           console.warn('Dar Al-Diyafa chat CDN failed, trying fallback:', src);

@@ -2286,7 +2286,7 @@ button {
 /* Generous inline & bottom clearance so neither left floating dock nor right @n8n/chat button covers footer text */
 .footer-bottom {
   padding-top: 1.4rem;
-  padding-bottom: 2.4rem;
+  padding-bottom: 5.75rem;
   padding-inline: 4.85rem;
   display: flex;
   flex-wrap: wrap;
@@ -2440,13 +2440,16 @@ button {
   pointer-events: auto !important;
 }
 
-/* Arabic label pill so visitors instantly recognise the chat button */
-.chat-window-wrapper .chat-window-toggle::after {
-  content: 'كلّم مضيفنا';
-  position: absolute;
-  right: calc(100% + 10px);
-  top: 50%;
-  transform: translateY(-50%);
+/* Real accessible clickable Arabic label pill paired with @n8n/chat button */
+.chat-host-pill {
+  position: fixed;
+  right: 86px;
+  bottom: 28px;
+  z-index: 10000;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   white-space: nowrap;
   direction: rtl;
   font-family: var(--font-body);
@@ -2454,26 +2457,36 @@ button {
   font-weight: 700;
   color: #16100A;
   background: linear-gradient(135deg, #E8C882 0%, #C89B53 100%);
-  border: 1px solid rgba(250, 244, 234, 0.5);
+  border: 1px solid rgba(250, 244, 234, 0.55);
   border-radius: 999px;
-  padding: 0.35rem 0.8rem;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
-  pointer-events: auto;
+  padding: 0 0.9rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42);
   cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
+}
+
+.chat-host-pill:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
 }
 
 @media (max-width: 480px) {
   .chat-window-wrapper { right: 12px !important; bottom: 12px !important; }
+  .chat-host-pill { right: 82px; bottom: 24px; }
   .floating-dock-left { left: 12px; bottom: 12px; }
 }
 
 /* Hide floating buttons cleanly when full-screen drawer or gallery modal is open */
 body.drawer-open .chat-window-wrapper,
 body.modal-open .chat-window-wrapper,
+body.drawer-open .chat-window-wrapper *,
+body.modal-open .chat-window-wrapper *,
+body.drawer-open .chat-host-pill,
+body.modal-open .chat-host-pill,
 body.drawer-open .floating-dock-left,
 body.modal-open .floating-dock-left {
-  opacity: 0;
-  pointer-events: none;
+  opacity: 0 !important;
+  pointer-events: none !important;
 }
 
 /* ==================== SCROLL REVEAL ANIMATIONS ==================== */
@@ -2643,7 +2656,7 @@ body.modal-open .floating-dock-left {
 
   .footer-bottom {
     padding-inline: 4.5rem;
-    padding-bottom: 3rem;
+    padding-bottom: 5.75rem;
   }
 }
 
