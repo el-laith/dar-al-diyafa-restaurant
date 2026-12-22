@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="شعار دار الضيافة">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6C67A"/>
+      <stop offset="50%" stop-color="#C89B53"/>
+      <stop offset="100%" stop-color="#9A6F2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#16100C"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.7"/>
+  <!-- 8-point Islamic geometric star -->
+  <g transform="translate(32 32)" fill="none" stroke="url(#goldGrad)" stroke-width="2">
+    <rect x="-13" y="-13" width="26" height="26" rx="1.5"/>
+    <rect x="-13" y="-13" width="26" height="26" rx="1.5" transform="rotate(45)"/>
+    <circle r="6" fill="#C89B53" stroke="none"/>
+    <circle r="2.5" fill="#16100C" stroke="none"/>
+  </g>
+</svg>
